@@ -183,6 +183,9 @@ if [ -s "./Scripture (${translation})/${folder_name}/${filename}.md" ]; then con
   # -a include alias 
   # --------------------
 
+  # NRSVUE patch: mark where each section heading ends, so text that follows a heading
+  # mid-verse (e.g. Genesis 2.4b) is not glued onto the heading when the lines are joined below
+  text=$(printf '%s\n' "$text" | sed -E 's/^(## .*[^ ]) *$/\1 @@HEND@@/')
   text=$(echo $text | sed 's/^(.*?)v1/v1/') # Deleting unwanted headers
 
   # Formatting the title for markdown
