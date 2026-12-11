@@ -5,7 +5,9 @@ root = pathlib.Path(sys.argv[1]); n = 0
 for f in root.rglob("*.md"):
     s = o = f.read_text(encoding="utf-8")
     # site-chrome headings the scraper now picks up after the passage
-    s = re.sub(r"\n## Font Size\n.*?(?=\n---|\n\*\*\*)", "\n", s, flags=re.S)
+    s = re.sub(r"\n## Font Size\b.*?(?=\n---|\n\*\*\*)", "\n", s, flags=re.S)
+    # end-of-heading markers written by bg2obs-nrsvue.sh: put the heading on its own line
+    s = re.sub(r" *@@HEND@@ *", "\n\n", s)
     # verse numbers Bible Gateway marks as mid-line
     s = re.sub(r"\s*<sup class=\"versenum[^\"]*\">\s*(\d+[a-z]?(?:[,-]\d+)?)\s*</sup>", lambda m: "\n\n###### v" + m.group(1).replace(",", "-") + "\n", s)
     s = re.sub(r'<i class="selah">([^<_]*)_', r"_\1_", s)
