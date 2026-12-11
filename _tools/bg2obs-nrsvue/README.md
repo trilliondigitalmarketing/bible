@@ -1,0 +1,31 @@
+# bg2obs-nrsvue
+
+Patched copy of [mkudija/BibleGateway-to-Obsidian-Catholic](https://github.com/mkudija/BibleGateway-to-Obsidian-Catholic) used to build `Scripture (NRSVUE)`.
+
+## Rebuild
+
+Run in an empty scratch folder, never inside the vault: the cleanup step rewrites every `.md` under the current directory.
+
+```bash
+gem install --user-install colorize optparse clipboard
+mkdir ~/nrsvue-build && cp bg2md.rb bg2obs-nrsvue.sh fix-nrsvue.py ~/nrsvue-build && cd ~/nrsvue-build
+bash bg2obs-nrsvue.sh -v NRSVUE -a      # fetch + upstream cleanup (run once)
+python3 fix-nrsvue.py "Scripture (NRSVUE)"
+```
+
+Greek Esther and the Prayer of Azariah (separate books in the NRSVue) are built in a second, separate scratch folder, then moved into `19 - Esther` and `34 - Daniel`:
+
+```bash
+EXTRAS=1 END=1 bash bg2obs-nrsvue.sh -v NRSVUE -a
+python3 fix-nrsvue.py "Scripture (NRSVUE)"
+```
+
+Optional: `START=0 END=6` (0-based book indexes) fetches a slice; `NO_CLEANUP=1` skips cleanup so slices can be merged and cleaned once.
+
+## Changes from upstream
+
+- `bg2md.rb`: accepts Bible Gateway's current verse/chapter markup (`versenum opening`, `mid-paragraph`, `<p> <span id=`), keeps table verses (Joshua 12), renders the divine name as LORD/GOD.
+- `bg2obs-nrsvue.sh`: 73-book loop fix, retries, resume, and NRSVUE name mapping (Acts; Baruch 6 = Letter of Jeremiah; Daniel 13 = Susanna; Daniel 14 = Bel and the Dragon), plus the `EXTRAS=1` mode.
+- `fix-nrsvue.py`: strips site-chrome headings, converts leftover verse tags, escapes the translation's own `[[ ]]` brackets.
+
+The NRSVue text is copyrighted by the National Council of Churches. Keep `Scripture (NRSVUE)` out of public repos.
