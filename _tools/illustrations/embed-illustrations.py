@@ -15,7 +15,7 @@ BOUNDARY = re.compile(r"^(###### |### |## |> \[!|---$|\*\*\*$)", re.M)
 
 folders = {}
 for d in os.listdir(root):
-    if " - " in d:
+    if os.path.isdir(os.path.join(root, d)):
         for f in os.listdir(os.path.join(root, d)):
             m = re.match(r"(.+)-(\d+)\.md$", f)
             if m:

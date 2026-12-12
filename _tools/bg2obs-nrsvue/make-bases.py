@@ -6,7 +6,7 @@ overview adds nothing to the graph. Run after fix-nrsvue.py, from the vault root
 
     python3 _tools/bg2obs-nrsvue/make-bases.py "Scripture (NRSVUE)"
 
-Greek Esther and the Prayer of Azariah must already be in "19 - Esther" and "34 - Daniel".
+Greek Esther and the Prayer of Azariah must already be in the Esther and Daniel folders.
 Each Base is a cards view showing one card per chapter. Links to a Base need the extension:
 [[✱ Job.base|Job]].
 """
@@ -41,7 +41,7 @@ CHAPTER = re.compile(r"-\d+\.md$")
 
 root = sys.argv[1].rstrip("/\\")
 made = 0
-for folder in sorted(d for d in os.listdir(root) if " - " in d):
+for folder in sorted(d for d in os.listdir(root) if os.path.isdir(os.path.join(root, d))):
     path = os.path.join(root, folder)
     files = os.listdir(path)
     chapters = [f[:-3] for f in files if CHAPTER.search(f)]
