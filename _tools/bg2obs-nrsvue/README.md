@@ -28,7 +28,7 @@ Last, replace the book overview notes with Obsidian Bases (run from the vault ro
 python3 _tools/bg2obs-nrsvue/make-bases.py "Scripture (NRSVUE)"
 ```
 
-Each `Book.base` lists that book's chapter notes through a filter, so it adds no links to the graph. Link to one with its extension: `[[Job.base|Job]]`. The filters name the folder path, so update them if `Scripture (NRSVUE)` or a book folder is renamed.
+Each `✱ Book.base` shows that book's chapter notes as cards through a filter, so it adds no links to the graph. Link to one with its extension: `[[✱ Job.base|Job]]`. The filters name the folder path, so update them if `Scripture (NRSVUE)` or a book folder is renamed.
 
 ## Changes from upstream
 
