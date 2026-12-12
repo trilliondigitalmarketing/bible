@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-br.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [简体中文](README.zh-cn.md)
+> **English-only fork.** This copy keeps the 35 English versions in `json/` and `xml/`. The full set (141 versions in 85 languages) lives upstream at [thiagobodruk/bible](https://github.com/thiagobodruk/bible); the counts and version tables below describe upstream.
 
 # Bible: XML and JSON
 
