@@ -255,6 +255,12 @@ if lump.empty?
   exit
 end
 
+# NRSVUE patch: keep psalm superscriptions ("A Psalm of David, ...") as an italic paragraph
+lump.gsub!(%r{<h4 class="psalm-title">(.*?)</h4>}) { "<p class=\"psalm-title\"><i>#{Regexp.last_match(1)}</i></p>" }
+# NRSVUE patch: keep translation notes ("The Long Ending of Mark", "Heb adds:") and the
+# Psalter's book headings ("Book I (Psalms 1-41)"); bg2obs/fix-nrsvue turn the markers into H3s
+lump.gsub!(%r{<h4 class="translation-note">(.*?)</h4>}) { "<p class=\"translation-note\">@@TNS@@#{Regexp.last_match(1)}@@TNE@@</p>" }
+lump.gsub!(%r{<hgroup>(.*?)</hgroup>}) { "<p class=\"psalm-book\">@@TNS@@#{Regexp.last_match(1).gsub(%r{</h2>\s*<h2[^>]*>}, ' ').gsub(%r{</?h2[^>]*>}, '')}@@TNE@@</p>" }
 # NRSVUE patch: flatten <table> blocks (e.g. Joshua 12) into a paragraph so their verses are kept
 lump.gsub!(%r{<table[^>]*>(.*?)</table>}) do
   rows = Regexp.last_match(1).gsub(%r{</td>\s*<td[^>]*>}, ' ').gsub(%r{</tr>}, '<br />').gsub(%r{</?(?:tr|td|th|tbody)[^>]*>}, '')

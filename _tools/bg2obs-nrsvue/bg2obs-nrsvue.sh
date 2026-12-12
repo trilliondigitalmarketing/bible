@@ -264,9 +264,9 @@ fi
 if [ "${NO_CLEANUP}" = "1" ]; then exit 0; fi
 # Clear unnecessary headers
 find . -name "*.md" -print0 | xargs -0 perl -pi -e 's/(^.*?\) )//g' # modify to not drop descriptive headers
-find . -name "*.md" -not -name "Est*.md" -print0 | xargs -0 perl -pi -e 's/#####.*(?=###### 1 )//g' # add to remove "##### Chapter 1" etc. (except Esther)
+find . -name "*.md" -not -name "Est*.md" -print0 | xargs -0 perl -pi -e 's/##### Chapter \d+\s*(?=###### 1 )//g' # add to remove "##### Chapter 1" etc. (except Esther)
 find . -name "Est*.md" -print0 | xargs -0 perl -pi -e 's/(##### Chapter .?[1-9])/\n$1/g' # keep chapter headers (Esther only)
-find . -name "*.md" -print0 | xargs -0 perl -pi -e 's/(_ _)|(__)/_/g' # modify italics (i.e. for Esther 1 and Daniel 3)
+find . -name "*.md" -print0 | xargs -0 perl -pi -e 's/_ _/ /g; s/__//g' # modify italics (i.e. for Esther 1 and Daniel 3)
 
 # Format verses into H6 headers
 find . -name "*.md" -print0 | xargs -0 perl -pi -e 's/######\s([0-9]\s|[0-9][0-9]\s|[0-9][0-9][0-9]\s)/\n\n###### v$1\n/g'
