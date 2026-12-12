@@ -22,6 +22,14 @@ python3 fix-nrsvue.py "Scripture (NRSVUE)"
 
 Optional: `START=0 END=6` (0-based book indexes) fetches a slice; `NO_CLEANUP=1` skips cleanup so slices can be merged and cleaned once.
 
+Last, replace the book overview notes with Obsidian Bases (run from the vault root, once the extras are in place):
+
+```bash
+python3 _tools/bg2obs-nrsvue/make-bases.py "Scripture (NRSVUE)"
+```
+
+Each `Book.base` lists that book's chapter notes through a filter, so it adds no links to the graph. Link to one with its extension: `[[Job.base|Job]]`. The filters name the folder path, so update them if `Scripture (NRSVUE)` or a book folder is renamed.
+
 ## Changes from upstream
 
 - `bg2md.rb`: accepts Bible Gateway's current verse/chapter markup (`versenum opening`, `mid-paragraph`, `<p> <span id=`), keeps table verses (Joshua 12), psalm superscriptions, translation notes ("The Long Ending of Mark") and the Psalter's book headings, and renders the divine name as LORD/GOD.
