@@ -1,7 +1,7 @@
 [
  {
-  "file": "001 Genesis 1.3 - The Creation of Light (Doré).jpg",
-  "timeline": 1,
+  "file": "0010 Genesis 1.3 - The Creation of Light (Doré).jpg",
+  "timeline": 10,
   "source": "File:001.The Creation of Light.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -13,8 +13,8 @@
   "verse": 3
  },
  {
-  "file": "002 Genesis 1.27 - The Creation of Adam (Michelangelo).jpg",
-  "timeline": 2,
+  "file": "0020 Genesis 1.27 - The Creation of Adam (Michelangelo).jpg",
+  "timeline": 20,
   "source": "File:Michelangelo - Creation of Adam (cropped).jpg",
   "kind": "painting",
   "artist": "Michelangelo",
@@ -26,8 +26,8 @@
   "verse": 27
  },
  {
-  "file": "003 Genesis 2.22 - The Creation of Eve (Doré).jpg",
-  "timeline": 3,
+  "file": "0030 Genesis 2.22 - The Creation of Eve (Doré).jpg",
+  "timeline": 30,
   "source": "File:002.The Creation of Eve.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -39,8 +39,21 @@
   "verse": 22
  },
  {
-  "file": "004 Genesis 3.23 - The Expulsion from the Garden of Eden (Masaccio).jpg",
-  "timeline": 4,
+  "file": "0040 Genesis 3.6 - The Garden of Eden with the Fall of Man (Brueghel).jpg",
+  "timeline": 40,
+  "source": "File:Jan Brueghel de Oude en Peter Paul Rubens - Het aards paradijs met de zondeval van Adam en Eva.jpg",
+  "kind": "painting",
+  "artist": "Jan Brueghel the Elder and Peter Paul Rubens",
+  "title": "The Garden of Eden with the Fall of Man",
+  "year": "c. 1615",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 3,
+  "verse": 6
+ },
+ {
+  "file": "0050 Genesis 3.23 - The Expulsion from the Garden of Eden (Masaccio).jpg",
+  "timeline": 50,
   "source": "File:Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg",
   "kind": "painting",
   "artist": "Masaccio",
@@ -52,8 +65,8 @@
   "verse": 23
  },
  {
-  "file": "005 Genesis 3.24 - Adam and Eve Are Driven out of Eden (Doré).jpg",
-  "timeline": 5,
+  "file": "0060 Genesis 3.24 - Adam and Eve Are Driven out of Eden (Doré).jpg",
+  "timeline": 60,
   "source": "File:003.Adam and Eve Are Driven out of Eden.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -65,8 +78,8 @@
   "verse": 24
  },
  {
-  "file": "006 Genesis 4.4 - Cain and Abel Offer Their Sacrifices (Doré).jpg",
-  "timeline": 6,
+  "file": "0070 Genesis 4.4 - Cain and Abel Offer Their Sacrifices (Doré).jpg",
+  "timeline": 70,
   "source": "File:004.Cain and Abel Offer Their Sacrifices.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -78,8 +91,8 @@
   "verse": 4
  },
  {
-  "file": "007 Genesis 4.8 - Cain Slays Abel (Doré).jpg",
-  "timeline": 7,
+  "file": "0080 Genesis 4.8 - Cain Slays Abel (Doré).jpg",
+  "timeline": 80,
   "source": "File:005.Cain Slays Abel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -91,8 +104,21 @@
   "verse": 8
  },
  {
-  "file": "008 Genesis 7.17 - The World Is Destroyed by Water (Doré).jpg",
-  "timeline": 8,
+  "file": "0090 Genesis 7.9 - Noahs Ark (Hicks).jpg",
+  "timeline": 90,
+  "source": "File:Edward Hicks, American - Noah's Ark - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "Edward Hicks",
+  "title": "Noah's Ark",
+  "year": "1846",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 7,
+  "verse": 9
+ },
+ {
+  "file": "0100 Genesis 7.17 - The World Is Destroyed by Water (Doré).jpg",
+  "timeline": 100,
   "source": "File:006.The World Is Destroyed by Water.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -104,8 +130,8 @@
   "verse": 17
  },
  {
-  "file": "009 Genesis 7.23 - The Great Flood (Doré).jpg",
-  "timeline": 9,
+  "file": "0110 Genesis 7.23 - The Great Flood (Doré).jpg",
+  "timeline": 110,
   "source": "File:007.The Great Flood.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -117,8 +143,8 @@
   "verse": 23
  },
  {
-  "file": "010 Genesis 8.11 - A Dove Is Sent Forth from the Ark (Doré).jpg",
-  "timeline": 10,
+  "file": "0120 Genesis 8.11 - A Dove Is Sent Forth from the Ark (Doré).jpg",
+  "timeline": 120,
   "source": "File:008.A Dove Is Sent Forth from the Ark.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -130,8 +156,8 @@
   "verse": 11
  },
  {
-  "file": "011 Genesis 9.25 - Noah Curses Ham and Canaan (Doré).jpg",
-  "timeline": 11,
+  "file": "0130 Genesis 9.25 - Noah Curses Ham and Canaan (Doré).jpg",
+  "timeline": 130,
   "source": "File:009.Noah Curses Ham and Canaan.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -143,8 +169,8 @@
   "verse": 25
  },
  {
-  "file": "012 Genesis 11.4 - The Tower of Babel (Bruegel).jpg",
-  "timeline": 12,
+  "file": "0140 Genesis 11.4 - The Tower of Babel (Bruegel).jpg",
+  "timeline": 140,
   "source": "File:Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg",
   "kind": "painting",
   "artist": "Pieter Bruegel the Elder",
@@ -156,8 +182,8 @@
   "verse": 4
  },
  {
-  "file": "013 Genesis 11.8 - The Tower of Babel (Doré).jpg",
-  "timeline": 13,
+  "file": "0150 Genesis 11.8 - The Tower of Babel (Doré).jpg",
+  "timeline": 150,
   "source": "File:010.The Tower of Babel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -169,8 +195,8 @@
   "verse": 8
  },
  {
-  "file": "014 Genesis 12.5 - Abraham Goes to the Land of Canaan (Doré).jpg",
-  "timeline": 14,
+  "file": "0160 Genesis 12.5 - Abraham Goes to the Land of Canaan (Doré).jpg",
+  "timeline": 160,
   "source": "File:011.Abraham Goes to the Land of Canaan.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -182,8 +208,8 @@
   "verse": 5
  },
  {
-  "file": "015 Genesis 18.2 - Abraham and the Three Angels (Doré).jpg",
-  "timeline": 15,
+  "file": "0170 Genesis 18.2 - Abraham and the Three Angels (Doré).jpg",
+  "timeline": 170,
   "source": "File:012.Abraham and the Three Angels.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -195,8 +221,8 @@
   "verse": 2
  },
  {
-  "file": "016 Genesis 19.24 - Lot Flees as Sodom and Gomorrah Burn (Doré).jpg",
-  "timeline": 16,
+  "file": "0180 Genesis 19.24 - Lot Flees as Sodom and Gomorrah Burn (Doré).jpg",
+  "timeline": 180,
   "source": "File:013.Lot Flees as Sodom and Gomorrah Burn.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -208,8 +234,21 @@
   "verse": 24
  },
  {
-  "file": "017 Genesis 21.14 - Abraham Sends Hagar and Ishmael Away (Doré).jpg",
-  "timeline": 17,
+  "file": "0190 Genesis 19.25 - The Destruction of Sodom and Gomorrah (Martin).jpg",
+  "timeline": 190,
+  "source": "File:John Martin - Sodom and Gomorrah.jpg",
+  "kind": "painting",
+  "artist": "John Martin",
+  "title": "The Destruction of Sodom and Gomorrah",
+  "year": "1852",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 19,
+  "verse": 25
+ },
+ {
+  "file": "0200 Genesis 21.14 - Abraham Sends Hagar and Ishmael Away (Doré).jpg",
+  "timeline": 200,
   "source": "File:014.Abraham Sends Hagar and Ishmael Away.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -221,8 +260,8 @@
   "verse": 14
  },
  {
-  "file": "018 Genesis 21.17 - Hagar and Ishmael in the Wilderness (Doré).jpg",
-  "timeline": 18,
+  "file": "0210 Genesis 21.17 - Hagar and Ishmael in the Wilderness (Doré).jpg",
+  "timeline": 210,
   "source": "File:015.Hagar and Ishmael in the Wilderness.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -234,8 +273,8 @@
   "verse": 17
  },
  {
-  "file": "019 Genesis 22.6 - The Testing of Abrahams Faith (Doré).jpg",
-  "timeline": 19,
+  "file": "0220 Genesis 22.6 - The Testing of Abrahams Faith (Doré).jpg",
+  "timeline": 220,
   "source": "File:016.The Testing of Abraham's Faith.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -247,8 +286,21 @@
   "verse": 6
  },
  {
-  "file": "020 Genesis 22.11 - The Sacrifice of Isaac (Rembrandt).jpg",
-  "timeline": 20,
+  "file": "0230 Genesis 22.10 - The Sacrifice of Isaac (Caravaggio).jpg",
+  "timeline": 230,
+  "source": "File:Sacrifice of Isaac-Caravaggio (Uffizi).jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "The Sacrifice of Isaac",
+  "year": "c. 1603",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 22,
+  "verse": 10
+ },
+ {
+  "file": "0240 Genesis 22.11 - The Sacrifice of Isaac (Rembrandt).jpg",
+  "timeline": 240,
   "source": "File:Rembrandt - Sacrifice of Isaac - WGA19096.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -260,8 +312,8 @@
   "verse": 11
  },
  {
-  "file": "021 Genesis 23.19 - The Burial of Sarah (Doré).jpg",
-  "timeline": 21,
+  "file": "0250 Genesis 23.19 - The Burial of Sarah (Doré).jpg",
+  "timeline": 250,
   "source": "File:017.The Burial of Sarah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -273,8 +325,8 @@
   "verse": 19
  },
  {
-  "file": "022 Genesis 24.17 - Eliezer and Rebekah at the Well (Doré).jpg",
-  "timeline": 22,
+  "file": "0260 Genesis 24.17 - Eliezer and Rebekah at the Well (Doré).jpg",
+  "timeline": 260,
   "source": "File:018.Eliezer and Rebekah at the Well.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -286,8 +338,8 @@
   "verse": 17
  },
  {
-  "file": "023 Genesis 24.64 - The Meeting of Isaac and Rebekah (Doré).jpg",
-  "timeline": 23,
+  "file": "0270 Genesis 24.64 - The Meeting of Isaac and Rebekah (Doré).jpg",
+  "timeline": 270,
   "source": "File:019.The Meeting of Isaac and Rebekah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -299,8 +351,8 @@
   "verse": 64
  },
  {
-  "file": "024 Genesis 27.27 - Isaac Blesses Jacob (Doré).jpg",
-  "timeline": 24,
+  "file": "0280 Genesis 27.27 - Isaac Blesses Jacob (Doré).jpg",
+  "timeline": 280,
   "source": "File:020.Isaac Blesses Jacob.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -312,8 +364,8 @@
   "verse": 27
  },
  {
-  "file": "025 Genesis 28.12 - Jacobs Dream (Doré).jpg",
-  "timeline": 25,
+  "file": "0290 Genesis 28.12 - Jacobs Dream (Doré).jpg",
+  "timeline": 290,
   "source": "File:021.Jacob's Dream.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -325,8 +377,21 @@
   "verse": 12
  },
  {
-  "file": "026 Genesis 29.10 - Jacob Tends Labans Flocks and Meets Rachel (Doré).jpg",
-  "timeline": 26,
+  "file": "0300 Genesis 28.12 - Jacobs Ladder (Blake).jpg",
+  "timeline": 300,
+  "source": "File:Blake jacobsladder.jpg",
+  "kind": "painting",
+  "artist": "William Blake",
+  "title": "Jacob's Ladder",
+  "year": "c. 1805",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 28,
+  "verse": 12
+ },
+ {
+  "file": "0310 Genesis 29.10 - Jacob Tends Labans Flocks and Meets Rachel (Doré).jpg",
+  "timeline": 310,
   "source": "File:022.Jacob Tends Laban's Flocks and Meets Rachel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -338,8 +403,8 @@
   "verse": 10
  },
  {
-  "file": "027 Genesis 32.11 - Jacob Prays for Protection (Doré).jpg",
-  "timeline": 27,
+  "file": "0320 Genesis 32.11 - Jacob Prays for Protection (Doré).jpg",
+  "timeline": 320,
   "source": "File:023.Jacob Prays for Protection.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -351,8 +416,8 @@
   "verse": 11
  },
  {
-  "file": "028 Genesis 32.24 - Jacob Wrestles with the Angel (Doré).jpg",
-  "timeline": 28,
+  "file": "0330 Genesis 32.24 - Jacob Wrestles with the Angel (Doré).jpg",
+  "timeline": 330,
   "source": "File:024.Jacob Wrestles with the Angel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -364,8 +429,8 @@
   "verse": 24
  },
  {
-  "file": "029 Genesis 32.25 - Jacob Wrestling with the Angel (Rembrandt).jpg",
-  "timeline": 29,
+  "file": "0340 Genesis 32.25 - Jacob Wrestling with the Angel (Rembrandt).jpg",
+  "timeline": 340,
   "source": "File:Rembrandt - Jacob Wrestling with the Angel - Google Art Project.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -377,8 +442,8 @@
   "verse": 25
  },
  {
-  "file": "030 Genesis 33.4 - Jacob and Esau Meet (Doré).jpg",
-  "timeline": 30,
+  "file": "0350 Genesis 33.4 - Jacob and Esau Meet (Doré).jpg",
+  "timeline": 350,
   "source": "File:025.Jacob and Esau Meet.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -390,8 +455,8 @@
   "verse": 4
  },
  {
-  "file": "031 Genesis 37.28 - Joseph Is Sold by His Brothers (Doré).jpg",
-  "timeline": 31,
+  "file": "0360 Genesis 37.28 - Joseph Is Sold by His Brothers (Doré).jpg",
+  "timeline": 360,
   "source": "File:026.Joseph Is Sold by His Brothers.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -403,8 +468,8 @@
   "verse": 28
  },
  {
-  "file": "032 Genesis 41.25 - Joseph Interprets Pharaohs Dream (Doré).jpg",
-  "timeline": 32,
+  "file": "0370 Genesis 41.25 - Joseph Interprets Pharaohs Dream (Doré).jpg",
+  "timeline": 370,
   "source": "File:027.Joseph Interprets Pharaoh's Dream.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -416,8 +481,8 @@
   "verse": 25
  },
  {
-  "file": "033 Genesis 45.3 - Joseph Reveals Himself to His Brothers (Doré).jpg",
-  "timeline": 33,
+  "file": "0380 Genesis 45.3 - Joseph Reveals Himself to His Brothers (Doré).jpg",
+  "timeline": 380,
   "source": "File:028.Joseph Reveals Himself to His Brothers.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -429,8 +494,8 @@
   "verse": 3
  },
  {
-  "file": "034 Genesis 46.5 - Jacob Goes to Egypt (Doré).jpg",
-  "timeline": 34,
+  "file": "0390 Genesis 46.5 - Jacob Goes to Egypt (Doré).jpg",
+  "timeline": 390,
   "source": "File:029.Jacob Goes to Egypt.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -442,8 +507,21 @@
   "verse": 5
  },
  {
-  "file": "035 Job 1.20 - Job Hears of His Misfortunes (Doré).jpg",
-  "timeline": 35,
+  "file": "0400 Genesis 48.14 - Jacob Blessing the Sons of Joseph (Rembrandt).jpg",
+  "timeline": 400,
+  "source": "File:Rembrandt - Jacob Blessing the Children of Joseph - WGA19117.jpg",
+  "kind": "painting",
+  "artist": "Rembrandt",
+  "title": "Jacob Blessing the Sons of Joseph",
+  "year": "1656",
+  "abbr": "Gn",
+  "book": "Genesis",
+  "chapter": 48,
+  "verse": 14
+ },
+ {
+  "file": "0410 Job 1.20 - Job Hears of His Misfortunes (Doré).jpg",
+  "timeline": 410,
   "source": "File:118.Job Hears of His Misfortunes.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -455,8 +533,8 @@
   "verse": 20
  },
  {
-  "file": "036 Job 2.13 - Job Speaks with His Friends (Doré).jpg",
-  "timeline": 36,
+  "file": "0420 Job 2.13 - Job Speaks with His Friends (Doré).jpg",
+  "timeline": 420,
   "source": "File:119.Job Speaks with His Friends.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -468,8 +546,8 @@
   "verse": 13
  },
  {
-  "file": "037 Exodus 2.3 - The Child Moses on the Nile (Doré).jpg",
-  "timeline": 37,
+  "file": "0430 Exodus 2.3 - The Child Moses on the Nile (Doré).jpg",
+  "timeline": 430,
   "source": "File:030.The Child Moses on the Nile.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -481,8 +559,8 @@
   "verse": 3
  },
  {
-  "file": "038 Exodus 2.6 - The Finding of Moses (Doré).jpg",
-  "timeline": 38,
+  "file": "0440 Exodus 2.6 - The Finding of Moses (Doré).jpg",
+  "timeline": 440,
   "source": "File:031.The Finding of Moses.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -494,8 +572,8 @@
   "verse": 6
  },
  {
-  "file": "039 Exodus 7.10 - Moses and Aaron Appear before Pharaoh (Doré).jpg",
-  "timeline": 39,
+  "file": "0450 Exodus 7.10 - Moses and Aaron Appear before Pharaoh (Doré).jpg",
+  "timeline": 450,
   "source": "File:032.Moses and Aaron Appear before Pharaoh.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -507,8 +585,8 @@
   "verse": 10
  },
  {
-  "file": "040 Exodus 9.6 - The Fifth Plague Livestock Disease (Doré).jpg",
-  "timeline": 40,
+  "file": "0460 Exodus 9.6 - The Fifth Plague Livestock Disease (Doré).jpg",
+  "timeline": 460,
   "source": "File:033.The Fifth Plague. Livestock Disease.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -520,8 +598,8 @@
   "verse": 6
  },
  {
-  "file": "041 Exodus 10.22 - The Ninth Plague Darkness (Doré).jpg",
-  "timeline": 41,
+  "file": "0470 Exodus 10.22 - The Ninth Plague Darkness (Doré).jpg",
+  "timeline": 470,
   "source": "File:034.The Ninth Plague. Darkness.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -533,8 +611,8 @@
   "verse": 22
  },
  {
-  "file": "042 Exodus 12.29 - The Firstborn of the Egyptians Are Slain (Doré).jpg",
-  "timeline": 42,
+  "file": "0480 Exodus 12.29 - The Firstborn of the Egyptians Are Slain (Doré).jpg",
+  "timeline": 480,
   "source": "File:035.The Firstborn of the Egyptians Are Slain.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -546,8 +624,8 @@
   "verse": 29
  },
  {
-  "file": "043 Exodus 12.31 - The Egyptians Ask Moses to Depart (Doré).jpg",
-  "timeline": 43,
+  "file": "0490 Exodus 12.31 - The Egyptians Ask Moses to Depart (Doré).jpg",
+  "timeline": 490,
   "source": "File:036.The Egyptians Ask Moses to Depart.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -559,8 +637,8 @@
   "verse": 31
  },
  {
-  "file": "044 Exodus 14.27 - The Egyptians Drown in the Sea (Doré).jpg",
-  "timeline": 44,
+  "file": "0500 Exodus 14.27 - The Egyptians Drown in the Sea (Doré).jpg",
+  "timeline": 500,
   "source": "File:037.The Egyptians Drown in the Sea.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -572,8 +650,8 @@
   "verse": 27
  },
  {
-  "file": "045 Exodus 19.16 - The Giving of the Law on Mount Sinai (Doré).jpg",
-  "timeline": 45,
+  "file": "0510 Exodus 19.16 - The Giving of the Law on Mount Sinai (Doré).jpg",
+  "timeline": 510,
   "source": "File:038.The Giving of the Law on Mount Sinai.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -585,8 +663,8 @@
   "verse": 16
  },
  {
-  "file": "046 Exodus 32.15 - Moses Comes Down from Mount Sinai (Doré).jpg",
-  "timeline": 46,
+  "file": "0520 Exodus 32.15 - Moses Comes Down from Mount Sinai (Doré).jpg",
+  "timeline": 520,
   "source": "File:039.Moses Comes Down from Mount Sinai.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -598,8 +676,8 @@
   "verse": 15
  },
  {
-  "file": "047 Exodus 32.19 - Moses Breaks the Tables of the Law (Doré).jpg",
-  "timeline": 47,
+  "file": "0530 Exodus 32.19 - Moses Breaks the Tables of the Law (Doré).jpg",
+  "timeline": 530,
   "source": "File:041A.Moses Breaks the Tables of the Law.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -611,8 +689,8 @@
   "verse": 19
  },
  {
-  "file": "048 Exodus 34.29 - Moses with the Ten Commandments (Rembrandt).jpg",
-  "timeline": 48,
+  "file": "0540 Exodus 34.29 - Moses with the Ten Commandments (Rembrandt).jpg",
+  "timeline": 540,
   "source": "File:Rembrandt - Moses with the Ten Commandments - Google Art Project.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -624,8 +702,8 @@
   "verse": 29
  },
  {
-  "file": "049 Numbers 13.23 - The Spies Return from the Promised Land (Doré).jpg",
-  "timeline": 49,
+  "file": "0550 Numbers 13.23 - The Spies Return from the Promised Land (Doré).jpg",
+  "timeline": 550,
   "source": "File:041B.The Spies Return from the Promised Land.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -637,8 +715,8 @@
   "verse": 23
  },
  {
-  "file": "050 Numbers 16.32 - The Death of Korah Dathan and Abiram (Doré).jpg",
-  "timeline": 50,
+  "file": "0560 Numbers 16.32 - The Death of Korah Dathan and Abiram (Doré).jpg",
+  "timeline": 560,
   "source": "File:040.The Death of Korah, Dathan, and Abiram.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -650,8 +728,8 @@
   "verse": 32
  },
  {
-  "file": "051 Numbers 20.11 - Moses Strikes the Rock at Horeb (Doré).jpg",
-  "timeline": 51,
+  "file": "0570 Numbers 20.11 - Moses Strikes the Rock at Horeb (Doré).jpg",
+  "timeline": 570,
   "source": "File:041.Moses Strikes the Rock at Horeb.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -663,8 +741,8 @@
   "verse": 11
  },
  {
-  "file": "052 Numbers 21.9 - The Bronze Serpent (Doré).jpg",
-  "timeline": 52,
+  "file": "0580 Numbers 21.9 - The Bronze Serpent (Doré).jpg",
+  "timeline": 580,
   "source": "File:042.The Bronze Serpent.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -676,8 +754,8 @@
   "verse": 9
  },
  {
-  "file": "053 Numbers 22.31 - An Angel Appears to Balaam (Doré).jpg",
-  "timeline": 53,
+  "file": "0590 Numbers 22.31 - An Angel Appears to Balaam (Doré).jpg",
+  "timeline": 590,
   "source": "File:043.An Angel Appears to Balaam.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -689,8 +767,8 @@
   "verse": 31
  },
  {
-  "file": "054 Joshua 3.17 - The Israelites Cross the Jordan River (Doré).jpg",
-  "timeline": 54,
+  "file": "0600 Joshua 3.17 - The Israelites Cross the Jordan River (Doré).jpg",
+  "timeline": 600,
   "source": "File:044. The Israelites Cross the Jordan River.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -702,8 +780,8 @@
   "verse": 17
  },
  {
-  "file": "055 Joshua 5.13 - An Angel Appears to the Israelites (Doré).jpg",
-  "timeline": 55,
+  "file": "0610 Joshua 5.13 - An Angel Appears to the Israelites (Doré).jpg",
+  "timeline": 610,
   "source": "File:045. An Angel Appears to the Israelites.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -715,8 +793,8 @@
   "verse": 13
  },
  {
-  "file": "056 Joshua 6.20 - The Walls of Jericho Fall Down (Doré).jpg",
-  "timeline": 56,
+  "file": "0620 Joshua 6.20 - The Walls of Jericho Fall Down (Doré).jpg",
+  "timeline": 620,
   "source": "File:046.The Walls of Jericho Fall Down.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -728,8 +806,8 @@
   "verse": 20
  },
  {
-  "file": "057 Joshua 6.23 - Joshua Spares Rahab (Doré).jpg",
-  "timeline": 57,
+  "file": "0630 Joshua 6.23 - Joshua Spares Rahab (Doré).jpg",
+  "timeline": 630,
   "source": "File:047.Joshua Spares Rahab.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -741,8 +819,8 @@
   "verse": 23
  },
  {
-  "file": "058 Joshua 7.25 - Achan Is Stoned to Death (Doré).jpg",
-  "timeline": 58,
+  "file": "0640 Joshua 7.25 - Achan Is Stoned to Death (Doré).jpg",
+  "timeline": 640,
   "source": "File:048.Achan Is Stoned to Death.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -754,8 +832,8 @@
   "verse": 25
  },
  {
-  "file": "059 Joshua 8.19 - Joshua Burns the Town of Ai (Doré).jpg",
-  "timeline": 59,
+  "file": "0650 Joshua 8.19 - Joshua Burns the Town of Ai (Doré).jpg",
+  "timeline": 650,
   "source": "File:049.Joshua Burns the Town of Ai.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -767,8 +845,8 @@
   "verse": 19
  },
  {
-  "file": "060 Joshua 10.11 - The Army of the Amorites Is Destroyed (Doré).jpg",
-  "timeline": 60,
+  "file": "0660 Joshua 10.11 - The Army of the Amorites Is Destroyed (Doré).jpg",
+  "timeline": 660,
   "source": "File:050.The Army of the Amorites Is Destroyed.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -780,8 +858,8 @@
   "verse": 11
  },
  {
-  "file": "061 Joshua 10.12 - Joshua Commands the Sun to Stand Still (Doré).jpg",
-  "timeline": 61,
+  "file": "0670 Joshua 10.12 - Joshua Commands the Sun to Stand Still (Doré).jpg",
+  "timeline": 670,
   "source": "File:051.Joshua Commands the Sun to Stand Still.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -793,8 +871,8 @@
   "verse": 12
  },
  {
-  "file": "062 Judges 4.21 - Jael Kills Sisera (Doré).jpg",
-  "timeline": 62,
+  "file": "0680 Judges 4.21 - Jael Kills Sisera (Doré).jpg",
+  "timeline": 680,
   "source": "File:052.Jael Kills Sisera.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -806,8 +884,21 @@
   "verse": 21
  },
  {
-  "file": "063 Judges 7.5 - Gideon Chooses 300 Soldiers (Doré).jpg",
-  "timeline": 63,
+  "file": "0690 Judges 5.1 - Deborah Praises Jael (Doré).jpg",
+  "timeline": 690,
+  "source": "File:Deborah Praises Jael (89397429).jpg",
+  "kind": "dore-ot",
+  "artist": "Gustave Doré",
+  "title": "Deborah Praises Jael",
+  "year": "1866",
+  "abbr": "Jgs",
+  "book": "Judges",
+  "chapter": 5,
+  "verse": 1
+ },
+ {
+  "file": "0700 Judges 7.5 - Gideon Chooses 300 Soldiers (Doré).jpg",
+  "timeline": 700,
   "source": "File:054.Gideon Chooses 300 Soldiers.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -819,8 +910,8 @@
   "verse": 5
  },
  {
-  "file": "064 Judges 7.22 - The Midianites Are Routed (Doré).jpg",
-  "timeline": 64,
+  "file": "0710 Judges 7.22 - The Midianites Are Routed (Doré).jpg",
+  "timeline": 710,
   "source": "File:055.The Midianites Are Routed.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -832,8 +923,8 @@
   "verse": 22
  },
  {
-  "file": "065 Judges 9.5 - The Death of Gideons Sons (Doré).jpg",
-  "timeline": 65,
+  "file": "0720 Judges 9.5 - The Death of Gideons Sons (Doré).jpg",
+  "timeline": 720,
   "source": "File:056.The Death of Gideon's Sons.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -845,8 +936,8 @@
   "verse": 5
  },
  {
-  "file": "066 Judges 9.53 - The Death of Abimelech (Doré).jpg",
-  "timeline": 66,
+  "file": "0730 Judges 9.53 - The Death of Abimelech (Doré).jpg",
+  "timeline": 730,
   "source": "File:057.The Death of Abimelech.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -858,8 +949,8 @@
   "verse": 53
  },
  {
-  "file": "067 Judges 11.34 - Jephthahs Daughter Comes to Meet Her Father (Doré).jpg",
-  "timeline": 67,
+  "file": "0740 Judges 11.34 - Jephthahs Daughter Comes to Meet Her Father (Doré).jpg",
+  "timeline": 740,
   "source": "File:058.Jephthah's Daughter Comes to Meet Her Father.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -871,8 +962,8 @@
   "verse": 34
  },
  {
-  "file": "068 Judges 11.38 - Israelite Women Mourn with Jephthahs Daughter (Doré).jpg",
-  "timeline": 68,
+  "file": "0750 Judges 11.38 - Israelite Women Mourn with Jephthahs Daughter (Doré).jpg",
+  "timeline": 750,
   "source": "File:059.Israelite Women Mourn with Jephthah's Daughter.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -884,8 +975,8 @@
   "verse": 38
  },
  {
-  "file": "069 Judges 14.6 - Samson Slays a Lion (Doré).jpg",
-  "timeline": 69,
+  "file": "0760 Judges 14.6 - Samson Slays a Lion (Doré).jpg",
+  "timeline": 760,
   "source": "File:060.Samson Slays a Lion.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -897,8 +988,8 @@
   "verse": 6
  },
  {
-  "file": "070 Judges 15.15 - Samson Destroys the Philistines with an Ass Jawbone (Doré).jpg",
-  "timeline": 70,
+  "file": "0770 Judges 15.15 - Samson Destroys the Philistines with an Ass Jawbone (Doré).jpg",
+  "timeline": 770,
   "source": "File:061.Samson Destroys the Philistines with an Ass' Jawbone.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -910,8 +1001,8 @@
   "verse": 15
  },
  {
-  "file": "071 Judges 16.3 - Samson Carries away the Gates of Gaza (Doré).jpg",
-  "timeline": 71,
+  "file": "0780 Judges 16.3 - Samson Carries away the Gates of Gaza (Doré).jpg",
+  "timeline": 780,
   "source": "File:062.Samson Carries away the Gates of Gaza.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -923,8 +1014,8 @@
   "verse": 3
  },
  {
-  "file": "072 Judges 16.19 - Samson and Delilah (Doré).jpg",
-  "timeline": 72,
+  "file": "0790 Judges 16.19 - Samson and Delilah (Doré).jpg",
+  "timeline": 790,
   "source": "File:063.Samson and Delilah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -936,8 +1027,21 @@
   "verse": 19
  },
  {
-  "file": "073 Judges 16.30 - The Death of Samson (Doré).jpg",
-  "timeline": 73,
+  "file": "0800 Judges 16.19 - Samson and Delilah (Rubens).jpg",
+  "timeline": 800,
+  "source": "File:Samson and Delilah by Rubens.jpg",
+  "kind": "painting",
+  "artist": "Peter Paul Rubens",
+  "title": "Samson and Delilah",
+  "year": "c. 1610",
+  "abbr": "Jgs",
+  "book": "Judges",
+  "chapter": 16,
+  "verse": 19
+ },
+ {
+  "file": "0810 Judges 16.30 - The Death of Samson (Doré).jpg",
+  "timeline": 810,
   "source": "File:064.The Death of Samson.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -949,8 +1053,8 @@
   "verse": 30
  },
  {
-  "file": "074 Judges 19.27 - A Levite Finds a Womans Corpse (Doré).jpg",
-  "timeline": 74,
+  "file": "0820 Judges 19.27 - A Levite Finds a Womans Corpse (Doré).jpg",
+  "timeline": 820,
   "source": "File:065.A Levite Finds a Woman's Corpse.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -962,8 +1066,8 @@
   "verse": 27
  },
  {
-  "file": "075 Judges 19.28 - The Levite Carries the Womans Body Away (Doré).jpg",
-  "timeline": 75,
+  "file": "0830 Judges 19.28 - The Levite Carries the Womans Body Away (Doré).jpg",
+  "timeline": 830,
   "source": "File:066.The Levite Carries the Woman's Body Away.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -975,8 +1079,8 @@
   "verse": 28
  },
  {
-  "file": "076 Judges 21.23 - The Benjaminites Take the Virgins of Jabesh-gilead (Doré).jpg",
-  "timeline": 76,
+  "file": "0840 Judges 21.23 - The Benjaminites Take the Virgins of Jabesh-gilead (Doré).jpg",
+  "timeline": 840,
   "source": "File:067.The Benjaminites Take the Virgins of Jabesh-gilead.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -988,8 +1092,8 @@
   "verse": 23
  },
  {
-  "file": "077 Ruth 1.16 - Naomi and Her Daughters-in-Law (Doré).jpg",
-  "timeline": 77,
+  "file": "0850 Ruth 1.16 - Naomi and Her Daughters-in-Law (Doré).jpg",
+  "timeline": 850,
   "source": "File:068.Naomi and Her Daughters-in-Law.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1001,8 +1105,8 @@
   "verse": 16
  },
  {
-  "file": "078 Ruth 2.8 - Ruth and Boaz (Doré).jpg",
-  "timeline": 78,
+  "file": "0860 Ruth 2.8 - Ruth and Boaz (Doré).jpg",
+  "timeline": 860,
   "source": "File:069.Ruth and Boaz.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1014,8 +1118,8 @@
   "verse": 8
  },
  {
-  "file": "079 1 Samuel 6.13 - The Ark Is Returned to Beth-shemesh (Doré).jpg",
-  "timeline": 79,
+  "file": "0870 1 Samuel 6.13 - The Ark Is Returned to Beth-shemesh (Doré).jpg",
+  "timeline": 870,
   "source": "File:070.The Ark Is Returned to Beth-shemesh.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1027,8 +1131,8 @@
   "verse": 13
  },
  {
-  "file": "080 1 Samuel 10.1 - Samuel Blesses Saul (Doré).jpg",
-  "timeline": 80,
+  "file": "0880 1 Samuel 10.1 - Samuel Blesses Saul (Doré).jpg",
+  "timeline": 880,
   "source": "File:070A.Samuel Blesses Saul.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1040,8 +1144,8 @@
   "verse": 1
  },
  {
-  "file": "081 1 Samuel 15.33 - The Death of Agag (Doré).jpg",
-  "timeline": 81,
+  "file": "0890 1 Samuel 15.33 - The Death of Agag (Doré).jpg",
+  "timeline": 890,
   "source": "File:071.The Death of Agag.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1053,8 +1157,8 @@
   "verse": 33
  },
  {
-  "file": "082 1 Samuel 17.51 - David Slays Goliath (Doré).jpg",
-  "timeline": 82,
+  "file": "0900 1 Samuel 17.51 - David Slays Goliath (Doré).jpg",
+  "timeline": 900,
   "source": "File:071A.David Slays Goliath.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1066,8 +1170,8 @@
   "verse": 51
  },
  {
-  "file": "083 1 Samuel 17.54 - David with the Head of Goliath (Caravaggio).jpg",
-  "timeline": 83,
+  "file": "0910 1 Samuel 17.54 - David with the Head of Goliath (Caravaggio).jpg",
+  "timeline": 910,
   "source": "File:David with the Head of Goliath-Caravaggio (1610).jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -1079,8 +1183,8 @@
   "verse": 54
  },
  {
-  "file": "084 1 Samuel 18.11 - Saul Attempts to Kill David (Doré).jpg",
-  "timeline": 84,
+  "file": "0920 1 Samuel 18.11 - Saul Attempts to Kill David (Doré).jpg",
+  "timeline": 920,
   "source": "File:072.Saul Attempts to Kill David.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1092,8 +1196,8 @@
   "verse": 11
  },
  {
-  "file": "085 1 Samuel 19.12 - David Escapes through a Window (Doré).jpg",
-  "timeline": 85,
+  "file": "0930 1 Samuel 19.12 - David Escapes through a Window (Doré).jpg",
+  "timeline": 930,
   "source": "File:073.David Escapes through a Window.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1105,8 +1209,8 @@
   "verse": 12
  },
  {
-  "file": "086 1 Samuel 20.42 - David and Jonathan (Doré).jpg",
-  "timeline": 86,
+  "file": "0940 1 Samuel 20.42 - David and Jonathan (Doré).jpg",
+  "timeline": 940,
   "source": "File:073A.David and Jonathan.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1118,8 +1222,8 @@
   "verse": 42
  },
  {
-  "file": "087 1 Samuel 24.11 - David Shows Saul How He Spared His Life (Doré).jpg",
-  "timeline": 87,
+  "file": "0950 1 Samuel 24.11 - David Shows Saul How He Spared His Life (Doré).jpg",
+  "timeline": 950,
   "source": "File:074.David Shows Saul How He Spared His Life.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1131,8 +1235,8 @@
   "verse": 11
  },
  {
-  "file": "088 1 Samuel 28.14 - Saul and the Witch of Endor (Doré).jpg",
-  "timeline": 88,
+  "file": "0960 1 Samuel 28.14 - Saul and the Witch of Endor (Doré).jpg",
+  "timeline": 960,
   "source": "File:075.Saul and the Witch of Endor.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1144,8 +1248,8 @@
   "verse": 14
  },
  {
-  "file": "089 1 Samuel 31.4 - The Death of Saul (Doré).jpg",
-  "timeline": 89,
+  "file": "0970 1 Samuel 31.4 - The Death of Saul (Doré).jpg",
+  "timeline": 970,
   "source": "File:076.The Death of Saul.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1157,8 +1261,8 @@
   "verse": 4
  },
  {
-  "file": "090 1 Samuel 31.12 - Jabesh-Gileadites Recover the Bodies of Saul and His Sons (Doré).jpg",
-  "timeline": 90,
+  "file": "0980 1 Samuel 31.12 - Jabesh-Gileadites Recover the Bodies of Saul and His Sons (Doré).jpg",
+  "timeline": 980,
   "source": "File:077.Jabesh-Gileadites Recover the Bodies of Saul and His Sons.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1170,8 +1274,8 @@
   "verse": 12
  },
  {
-  "file": "091 2 Samuel 2.16 - Combat between Soldiers of Ish-bosheth and David (Doré).jpg",
-  "timeline": 91,
+  "file": "0990 2 Samuel 2.16 - Combat between Soldiers of Ish-bosheth and David (Doré).jpg",
+  "timeline": 990,
   "source": "File:078.Combat between Soldiers of Ish-bosheth and David.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1183,8 +1287,8 @@
   "verse": 16
  },
  {
-  "file": "092 2 Samuel 12.29 - David Attacks the Ammonites (Doré).jpg",
-  "timeline": 92,
+  "file": "1000 2 Samuel 12.29 - David Attacks the Ammonites (Doré).jpg",
+  "timeline": 1000,
   "source": "File:079.David Attacks the Ammonites.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1196,8 +1300,8 @@
   "verse": 29
  },
  {
-  "file": "093 2 Samuel 18.9 - The Death of Absalom (Doré).jpg",
-  "timeline": 93,
+  "file": "1010 2 Samuel 18.9 - The Death of Absalom (Doré).jpg",
+  "timeline": 1010,
   "source": "File:080.The Death of Absalom.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1209,8 +1313,8 @@
   "verse": 9
  },
  {
-  "file": "094 2 Samuel 18.33 - David Mourns the Death of Absalom (Doré).jpg",
-  "timeline": 94,
+  "file": "1020 2 Samuel 18.33 - David Mourns the Death of Absalom (Doré).jpg",
+  "timeline": 1020,
   "source": "File:081.David Mourns the Death of Absalom.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1222,8 +1326,8 @@
   "verse": 33
  },
  {
-  "file": "095 2 Samuel 21.10 - Rizpahs Kindness toward the Dead (Doré).jpg",
-  "timeline": 95,
+  "file": "1030 2 Samuel 21.10 - Rizpahs Kindness toward the Dead (Doré).jpg",
+  "timeline": 1030,
   "source": "File:082.Rizpah’s Kindness toward the Dead.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1235,8 +1339,8 @@
   "verse": 10
  },
  {
-  "file": "096 2 Samuel 21.17 - Abishai Saves Davids Life (Doré).jpg",
-  "timeline": 96,
+  "file": "1040 2 Samuel 21.17 - Abishai Saves Davids Life (Doré).jpg",
+  "timeline": 1040,
   "source": "File:083.Abishai Saves David's Life.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1248,8 +1352,8 @@
   "verse": 17
  },
  {
-  "file": "097 1 Chronicles 21.15 - The Plague of Jerusalem (Doré).jpg",
-  "timeline": 97,
+  "file": "1050 1 Chronicles 21.15 - The Plague of Jerusalem (Doré).jpg",
+  "timeline": 1050,
   "source": "File:102A.The Plague of Jerusalem.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1261,8 +1365,21 @@
   "verse": 15
  },
  {
-  "file": "098 1 Kings 3.27 - The Judgment of Solomon (Doré).jpg",
-  "timeline": 98,
+  "file": "1060 1 Kings 3.25 - The Judgment of Solomon (Poussin).jpg",
+  "timeline": 1060,
+  "source": "File:Nicolas Poussin - The Judgment of Solomon - WGA18330.jpg",
+  "kind": "painting",
+  "artist": "Nicolas Poussin",
+  "title": "The Judgment of Solomon",
+  "year": "1649",
+  "abbr": "1 Kgs",
+  "book": "1 Kings",
+  "chapter": 3,
+  "verse": 25
+ },
+ {
+  "file": "1070 1 Kings 3.27 - The Judgment of Solomon (Doré).jpg",
+  "timeline": 1070,
   "source": "File:084.The Judgment of Solomon.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1274,8 +1391,8 @@
   "verse": 27
  },
  {
-  "file": "099 1 Kings 5.6 - Cedars Are Cut Down for the Jerusalem Temple (Doré).jpg",
-  "timeline": 99,
+  "file": "1080 1 Kings 5.6 - Cedars Are Cut Down for the Jerusalem Temple (Doré).jpg",
+  "timeline": 1080,
   "source": "File:085.Cedars Are Cut Down for the Jerusalem Temple.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1287,8 +1404,8 @@
   "verse": 6
  },
  {
-  "file": "100 1 Kings 10.2 - Solomon Receives the Queen of Sheba (Doré).jpg",
-  "timeline": 100,
+  "file": "1090 1 Kings 10.2 - Solomon Receives the Queen of Sheba (Doré).jpg",
+  "timeline": 1090,
   "source": "File:086.Solomon Receives the Queen of Sheba.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1300,8 +1417,8 @@
   "verse": 2
  },
  {
-  "file": "101 1 Kings 4.32 - King Solomon in Old Age (Doré).jpg",
-  "timeline": 101,
+  "file": "1100 1 Kings 4.32 - King Solomon in Old Age (Doré).jpg",
+  "timeline": 1100,
   "source": "File:087.King Solomon in Old Age.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1313,8 +1430,8 @@
   "verse": 32
  },
  {
-  "file": "102 1 Kings 13.24 - The Disobedient Prophet Is Slain by a Lion (Doré).jpg",
-  "timeline": 102,
+  "file": "1110 1 Kings 13.24 - The Disobedient Prophet Is Slain by a Lion (Doré).jpg",
+  "timeline": 1110,
   "source": "File:088.The Disobedient Prophet Is Slain by a Lion.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1326,8 +1443,8 @@
   "verse": 24
  },
  {
-  "file": "103 1 Kings 17.22 - Elijah Raises the Son of the Widow of Zarephath (Doré).jpg",
-  "timeline": 103,
+  "file": "1120 1 Kings 17.22 - Elijah Raises the Son of the Widow of Zarephath (Doré).jpg",
+  "timeline": 1120,
   "source": "File:089.Elijah Raises the Son of the Widow of Zarephath.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1339,8 +1456,8 @@
   "verse": 22
  },
  {
-  "file": "104 1 Kings 18.40 - The Prophets of Baal Are Slaughtered (Doré).jpg",
-  "timeline": 104,
+  "file": "1130 1 Kings 18.40 - The Prophets of Baal Are Slaughtered (Doré).jpg",
+  "timeline": 1130,
   "source": "File:090.The Prophets of Baal Are Slaughtered.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1352,8 +1469,8 @@
   "verse": 40
  },
  {
-  "file": "105 1 Kings 19.5 - Elijah Is Nourished by an Angel (Doré).jpg",
-  "timeline": 105,
+  "file": "1140 1 Kings 19.5 - Elijah Is Nourished by an Angel (Doré).jpg",
+  "timeline": 1140,
   "source": "File:091.Elijah Is Nourished by an Angel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1365,8 +1482,8 @@
   "verse": 5
  },
  {
-  "file": "106 1 Kings 20.29 - The Israelites Slaughter the Syrians (Doré).jpg",
-  "timeline": 106,
+  "file": "1150 1 Kings 20.29 - The Israelites Slaughter the Syrians (Doré).jpg",
+  "timeline": 1150,
   "source": "File:092.The Israelites Slaughter the Syrians.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1378,8 +1495,8 @@
   "verse": 29
  },
  {
-  "file": "107 1 Kings 22.35 - The Death of Ahab (Doré).jpg",
-  "timeline": 107,
+  "file": "1160 1 Kings 22.35 - The Death of Ahab (Doré).jpg",
+  "timeline": 1160,
   "source": "File:093.The Death of Ahab.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1391,8 +1508,8 @@
   "verse": 35
  },
  {
-  "file": "108 2 Chronicles 20.24 - The Ammonite and Moabite Armies Are Destroyed (Doré).jpg",
-  "timeline": 108,
+  "file": "1170 2 Chronicles 20.24 - The Ammonite and Moabite Armies Are Destroyed (Doré).jpg",
+  "timeline": 1170,
   "source": "File:103.The Ammonite and Moabite Armies Are Destroyed.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1404,8 +1521,8 @@
   "verse": 24
  },
  {
-  "file": "109 2 Kings 1.10 - Elijah Destroys the Messengers of Ahaziah (Doré).jpg",
-  "timeline": 109,
+  "file": "1180 2 Kings 1.10 - Elijah Destroys the Messengers of Ahaziah (Doré).jpg",
+  "timeline": 1180,
   "source": "File:094.Elijah Destroys the Messengers of Ahaziah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1417,8 +1534,8 @@
   "verse": 10
  },
  {
-  "file": "110 2 Kings 2.11 - Elijah Ascends to Heaven in a Chariot of Fire (Doré).jpg",
-  "timeline": 110,
+  "file": "1190 2 Kings 2.11 - Elijah Ascends to Heaven in a Chariot of Fire (Doré).jpg",
+  "timeline": 1190,
   "source": "File:095.Elijah Ascends to Heaven in a Chariot of Fire.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1430,8 +1547,8 @@
   "verse": 11
  },
  {
-  "file": "111 2 Kings 2.24 - Some Children Are Destroyed by Bears (Doré).jpg",
-  "timeline": 111,
+  "file": "1200 2 Kings 2.24 - Some Children Are Destroyed by Bears (Doré).jpg",
+  "timeline": 1200,
   "source": "File:095.Some Children Are Destroyed by Bears.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1443,8 +1560,8 @@
   "verse": 24
  },
  {
-  "file": "112 2 Kings 6.25 - A Famine in Samaria (Doré).jpg",
-  "timeline": 112,
+  "file": "1210 2 Kings 6.25 - A Famine in Samaria (Doré).jpg",
+  "timeline": 1210,
   "source": "File:096.A Famine in Samaria.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1456,8 +1573,8 @@
   "verse": 25
  },
  {
-  "file": "113 2 Kings 9.33 - The Death of Jezebel (Doré).jpg",
-  "timeline": 113,
+  "file": "1220 2 Kings 9.33 - The Death of Jezebel (Doré).jpg",
+  "timeline": 1220,
   "source": "File:097.The Death of Jezebel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1469,8 +1586,8 @@
   "verse": 33
  },
  {
-  "file": "114 2 Kings 9.35 - Jehus Companions Find Jezebels Remains (Doré).jpg",
-  "timeline": 114,
+  "file": "1230 2 Kings 9.35 - Jehus Companions Find Jezebels Remains (Doré).jpg",
+  "timeline": 1230,
   "source": "File:098.Jehu's Companions Find Jezebel's Remains.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1482,8 +1599,8 @@
   "verse": 35
  },
  {
-  "file": "115 2 Kings 11.16 - The Death of Athaliah (Doré).jpg",
-  "timeline": 115,
+  "file": "1240 2 Kings 11.16 - The Death of Athaliah (Doré).jpg",
+  "timeline": 1240,
   "source": "File:099.The Death of Athaliah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1495,8 +1612,8 @@
   "verse": 16
  },
  {
-  "file": "116 Jonah 2.10 - Jonah Is Spewed Forth by the Whale (Doré).jpg",
-  "timeline": 116,
+  "file": "1250 Jonah 2.10 - Jonah Is Spewed Forth by the Whale (Doré).jpg",
+  "timeline": 1250,
   "source": "File:137.Jonah Is Spewed Forth by the Whale.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1508,8 +1625,21 @@
   "verse": 10
  },
  {
-  "file": "117 Jonah 3.4 - Jonah Preaches to the Ninevites (Doré).jpg",
-  "timeline": 117,
+  "file": "1260 Jonah 2.10 - Jonah and the Whale (Lastman).jpg",
+  "timeline": 1260,
+  "source": "File:Pieter Lastman - Jonah and the Whale - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "Pieter Lastman",
+  "title": "Jonah and the Whale",
+  "year": "1621",
+  "abbr": "Jon",
+  "book": "Jonah",
+  "chapter": 2,
+  "verse": 10
+ },
+ {
+  "file": "1270 Jonah 3.4 - Jonah Preaches to the Ninevites (Doré).jpg",
+  "timeline": 1270,
   "source": "File:138.Jonah Preaches to the Ninevites.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1521,8 +1651,8 @@
   "verse": 4
  },
  {
-  "file": "118 Amos 1.1 - The Prophet Amos (Doré).jpg",
-  "timeline": 118,
+  "file": "1280 Amos 1.1 - The Prophet Amos (Doré).jpg",
+  "timeline": 1280,
   "source": "File:136.The Prophet Amos.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1534,8 +1664,8 @@
   "verse": 1
  },
  {
-  "file": "119 Isaiah 1.2 - The Prophet Isaiah (Doré).jpg",
-  "timeline": 119,
+  "file": "1290 Isaiah 1.2 - The Prophet Isaiah (Doré).jpg",
+  "timeline": 1290,
   "source": "File:120.The Prophet Isaiah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1547,8 +1677,8 @@
   "verse": 2
  },
  {
-  "file": "120 Isaiah 13.19 - Isaiahs Vision of the Destruction of Babylon (Doré).jpg",
-  "timeline": 120,
+  "file": "1300 Isaiah 13.19 - Isaiahs Vision of the Destruction of Babylon (Doré).jpg",
+  "timeline": 1300,
   "source": "File:121.Isaiah's Vision of the Destruction of Babylon.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1560,8 +1690,8 @@
   "verse": 19
  },
  {
-  "file": "121 Isaiah 27.1 - The Destruction of Leviathan (Doré).jpg",
-  "timeline": 121,
+  "file": "1310 Isaiah 27.1 - The Destruction of Leviathan (Doré).jpg",
+  "timeline": 1310,
   "source": "File:122.The Destruction of Leviathan.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1573,8 +1703,8 @@
   "verse": 1
  },
  {
-  "file": "122 Micah 7.1 - Micah Exhorts the Israelites to Repent (Doré).jpg",
-  "timeline": 122,
+  "file": "1320 Micah 7.1 - Micah Exhorts the Israelites to Repent (Doré).jpg",
+  "timeline": 1320,
   "source": "File:139.Micah Exhorts the Israelites to Repent.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1586,8 +1716,8 @@
   "verse": 1
  },
  {
-  "file": "123 2 Kings 17.25 - Foreign Nations Are Slain by Lions in Samaria (Doré).jpg",
-  "timeline": 123,
+  "file": "1330 2 Kings 17.25 - Foreign Nations Are Slain by Lions in Samaria (Doré).jpg",
+  "timeline": 1330,
   "source": "File:100.Foreign Nations Are Slain by Lions in Samaria.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1599,8 +1729,8 @@
   "verse": 25
  },
  {
-  "file": "124 Tobit 6.3 - Tobias and the Angel (Doré).jpg",
-  "timeline": 124,
+  "file": "1340 Tobit 6.3 - Tobias and the Angel (Doré).jpg",
+  "timeline": 1340,
   "source": "File:110.Tobias and the Angel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1612,8 +1742,8 @@
   "verse": 3
  },
  {
-  "file": "125 Tobit 12.15 - The Angel Raphael and the Family of Tobit (Doré).jpg",
-  "timeline": 125,
+  "file": "1350 Tobit 12.15 - The Angel Raphael and the Family of Tobit (Doré).jpg",
+  "timeline": 1350,
   "source": "File:111.The Angel Raphael and the Family of Tobit.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1625,8 +1755,8 @@
   "verse": 15
  },
  {
-  "file": "126 2 Kings 19.35 - Sennacheribs Army Is Destroyed (Doré).jpg",
-  "timeline": 126,
+  "file": "1360 2 Kings 19.35 - Sennacheribs Army Is Destroyed (Doré).jpg",
+  "timeline": 1360,
   "source": "File:101.Sennacherib's Army Is Destroyed.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1638,8 +1768,8 @@
   "verse": 35
  },
  {
-  "file": "127 Judith 13.8 - Judith and Holofernes (Doré).jpg",
-  "timeline": 127,
+  "file": "1370 Judith 13.8 - Judith and Holofernes (Doré).jpg",
+  "timeline": 1370,
   "source": "File:112.Judith and Holofernes.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1651,8 +1781,8 @@
   "verse": 8
  },
  {
-  "file": "128 Judith 13.8 - Judith Beheading Holofernes (Gentileschi).jpg",
-  "timeline": 128,
+  "file": "1380 Judith 13.8 - Judith Beheading Holofernes (Gentileschi).jpg",
+  "timeline": 1380,
   "source": "File:Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg",
   "kind": "painting",
   "artist": "Artemisia Gentileschi",
@@ -1664,8 +1794,21 @@
   "verse": 8
  },
  {
-  "file": "129 Judith 13.15 - Judith Shows the Head of Holofernes (Doré).jpg",
-  "timeline": 129,
+  "file": "1390 Judith 13.8 - Judith Beheading Holofernes (Caravaggio).jpg",
+  "timeline": 1390,
+  "source": "File:Caravaggio Judith Beheading Holofernes.jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "Judith Beheading Holofernes",
+  "year": "c. 1599",
+  "abbr": "Jdt",
+  "book": "Judith",
+  "chapter": 13,
+  "verse": 8
+ },
+ {
+  "file": "1400 Judith 13.15 - Judith Shows the Head of Holofernes (Doré).jpg",
+  "timeline": 1400,
   "source": "File:113.Judith Shows the Head of Holofernes.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1677,8 +1820,8 @@
   "verse": 15
  },
  {
-  "file": "130 Jeremiah 1.5 - The Prophet Jeremiah (Doré).jpg",
-  "timeline": 130,
+  "file": "1410 Jeremiah 1.5 - The Prophet Jeremiah (Doré).jpg",
+  "timeline": 1410,
   "source": "File:123.The Prophet Jeremiah.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1690,8 +1833,8 @@
   "verse": 5
  },
  {
-  "file": "131 Jeremiah 36.4 - Baruch Writes Jeremiahs Prophecies (Doré).jpg",
-  "timeline": 131,
+  "file": "1420 Jeremiah 36.4 - Baruch Writes Jeremiahs Prophecies (Doré).jpg",
+  "timeline": 1420,
   "source": "File:123.Baruch Writes Jeremiah's Prophecies.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1703,8 +1846,8 @@
   "verse": 4
  },
  {
-  "file": "132 Daniel 1.6 - Daniel among the Exiles (Doré).jpg",
-  "timeline": 132,
+  "file": "1430 Daniel 1.6 - Daniel among the Exiles (Doré).jpg",
+  "timeline": 1430,
   "source": "File:128.Daniel among the Exiles.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1716,8 +1859,8 @@
   "verse": 6
  },
  {
-  "file": "133 Daniel 13.19 - Susanna in the Bath (Doré).jpg",
-  "timeline": 133,
+  "file": "1440 Daniel 13.19 - Susanna in the Bath (Doré).jpg",
+  "timeline": 1440,
   "source": "File:133.Susanna in the Bath.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1729,8 +1872,8 @@
   "verse": 19
  },
  {
-  "file": "134 Daniel 13.60 - The Justification of Susanna (Doré).jpg",
-  "timeline": 134,
+  "file": "1450 Daniel 13.60 - The Justification of Susanna (Doré).jpg",
+  "timeline": 1450,
   "source": "File:134.The Justification of Susanna.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1742,8 +1885,8 @@
   "verse": 60
  },
  {
-  "file": "135 Ezekiel 1.3 - The Prophet Ezekiel (Doré).jpg",
-  "timeline": 135,
+  "file": "1460 Ezekiel 1.3 - The Prophet Ezekiel (Doré).jpg",
+  "timeline": 1460,
   "source": "File:126.The Prophet Ezekiel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1755,8 +1898,8 @@
   "verse": 3
  },
  {
-  "file": "136 Daniel 3.25 - Shadrach Meshach and Abednego in the Furnace (Doré).jpg",
-  "timeline": 136,
+  "file": "1470 Daniel 3.25 - Shadrach Meshach and Abednego in the Furnace (Doré).jpg",
+  "timeline": 1470,
   "source": "File:129.Shadrach, Meshach and Abednego in the Furnace.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1768,8 +1911,8 @@
   "verse": 25
  },
  {
-  "file": "137 2 Kings 25.7 - Zedekiahs Sons Are Slaughtered before His Eyes (Doré).jpg",
-  "timeline": 137,
+  "file": "1480 2 Kings 25.7 - Zedekiahs Sons Are Slaughtered before His Eyes (Doré).jpg",
+  "timeline": 1480,
   "source": "File:102.Zedekiah's Sons Are Slaughtered before His Eyes.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1781,8 +1924,8 @@
   "verse": 7
  },
  {
-  "file": "138 Jeremiah 9.1 - Jeremiah Lamenting the Destruction of Jerusalem (Rembrandt).jpg",
-  "timeline": 138,
+  "file": "1490 Jeremiah 9.1 - Jeremiah Lamenting the Destruction of Jerusalem (Rembrandt).jpg",
+  "timeline": 1490,
   "source": "File:Rembrandt Harmensz. van Rijn - Jeremia treurend over de verwoesting van Jeruzalem - Google Art Project.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -1794,8 +1937,8 @@
   "verse": 1
  },
  {
-  "file": "139 Lamentations 1.1 - People Mourn over the Destruction of Jerusalem (Doré).jpg",
-  "timeline": 139,
+  "file": "1500 Lamentations 1.1 - People Mourn over the Destruction of Jerusalem (Doré).jpg",
+  "timeline": 1500,
   "source": "File:124.People Mourn over the Destruction of Jerusalem.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1807,8 +1950,8 @@
   "verse": 1
  },
  {
-  "file": "140 Baruch 1.3 - Baruch (Doré).jpg",
-  "timeline": 140,
+  "file": "1510 Baruch 1.3 - Baruch (Doré).jpg",
+  "timeline": 1510,
   "source": "File:125.Baruch.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1820,8 +1963,21 @@
   "verse": 3
  },
  {
-  "file": "141 Daniel 7.3 - Daniels Vision of the Four Beasts (Doré).jpg",
-  "timeline": 141,
+  "file": "1520 Ezekiel 37.7 - The Vision of the Valley of Dry Bones (Doré).jpg",
+  "timeline": 1520,
+  "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89468902).jpg",
+  "kind": "dore-ot",
+  "artist": "Gustave Doré",
+  "title": "The Vision of the Valley of Dry Bones",
+  "year": "1866",
+  "abbr": "Ez",
+  "book": "Ezekiel",
+  "chapter": 37,
+  "verse": 7
+ },
+ {
+  "file": "1530 Daniel 7.3 - Daniels Vision of the Four Beasts (Doré).jpg",
+  "timeline": 1530,
   "source": "File:132.Daniel's Vision of the Four Beasts.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1833,8 +1989,8 @@
   "verse": 3
  },
  {
-  "file": "142 Daniel 5.5 - Belshazzars Feast (Rembrandt).jpg",
-  "timeline": 142,
+  "file": "1540 Daniel 5.5 - Belshazzars Feast (Rembrandt).jpg",
+  "timeline": 1540,
   "source": "File:Rembrandt-Belsazar.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -1846,8 +2002,21 @@
   "verse": 5
  },
  {
-  "file": "143 Daniel 5.25 - Daniel Interprets the Writing on the Wall (Doré).jpg",
-  "timeline": 143,
+  "file": "1550 Daniel 5.6 - Belshazzars Feast (Martin).jpg",
+  "timeline": 1550,
+  "source": "File:John Martin - Belshazzar's Feast - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "John Martin",
+  "title": "Belshazzar's Feast",
+  "year": "1820",
+  "abbr": "Dn",
+  "book": "Daniel",
+  "chapter": 5,
+  "verse": 6
+ },
+ {
+  "file": "1560 Daniel 5.25 - Daniel Interprets the Writing on the Wall (Doré).jpg",
+  "timeline": 1560,
   "source": "File:130.Daniel Interprets the Writing on the Wall.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1859,8 +2028,8 @@
   "verse": 25
  },
  {
-  "file": "144 Daniel 6.16 - Daniel in the Lions Den (Rubens).jpg",
-  "timeline": 144,
+  "file": "1570 Daniel 6.16 - Daniel in the Lions Den (Rubens).jpg",
+  "timeline": 1570,
   "source": "File:Sir Peter Paul Rubens - Daniel in the Lions' Den - Google Art Project.jpg",
   "kind": "painting",
   "artist": "Peter Paul Rubens",
@@ -1872,8 +2041,21 @@
   "verse": 16
  },
  {
-  "file": "145 Daniel 6.22 - Daniel in the Lions Den (Doré).jpg",
-  "timeline": 145,
+  "file": "1580 Daniel 6.21 - Daniels Answer to the King (Riviere).jpg",
+  "timeline": 1580,
+  "source": "File:Daniel's Answer to the King.jpg",
+  "kind": "painting",
+  "artist": "Briton Rivière",
+  "title": "Daniel's Answer to the King",
+  "year": "1890",
+  "abbr": "Dn",
+  "book": "Daniel",
+  "chapter": 6,
+  "verse": 21
+ },
+ {
+  "file": "1590 Daniel 6.22 - Daniel in the Lions Den (Doré).jpg",
+  "timeline": 1590,
   "source": "File:131.Daniel in the Lions' Den.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1885,8 +2067,8 @@
   "verse": 22
  },
  {
-  "file": "146 Daniel 14.19 - Daniel Confounds the Priests of Bel (Doré).jpg",
-  "timeline": 146,
+  "file": "1600 Daniel 14.19 - Daniel Confounds the Priests of Bel (Doré).jpg",
+  "timeline": 1600,
   "source": "File:135.Daniel Confounds the Priests of Bel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1898,8 +2080,8 @@
   "verse": 19
  },
  {
-  "file": "147 Ezra 1.7 - Cyrus Restores the Vessels of the Temple (Doré).jpg",
-  "timeline": 147,
+  "file": "1610 Ezra 1.7 - Cyrus Restores the Vessels of the Temple (Doré).jpg",
+  "timeline": 1610,
   "source": "File:104.Cyrus Restores the Vessels of the Temple.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1911,8 +2093,8 @@
   "verse": 7
  },
  {
-  "file": "148 Ezra 3.10 - The Rebuilding of the Temple Is Begun (Doré).jpg",
-  "timeline": 148,
+  "file": "1620 Ezra 3.10 - The Rebuilding of the Temple Is Begun (Doré).jpg",
+  "timeline": 1620,
   "source": "File:105.The Rebuilding of the Temple Is Begun.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1924,8 +2106,8 @@
   "verse": 10
  },
  {
-  "file": "149 Zechariah 6.1 - Zechariahs Vision of Four Chariots (Doré).jpg",
-  "timeline": 149,
+  "file": "1630 Zechariah 6.1 - Zechariahs Vision of Four Chariots (Doré).jpg",
+  "timeline": 1630,
   "source": "File:140.Zechariah's Vision of Four Chariots.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1937,8 +2119,8 @@
   "verse": 1
  },
  {
-  "file": "150 Esther 1.12 - Queen Vashti Refuses to Obey Ahasuerus Command (Doré).jpg",
-  "timeline": 150,
+  "file": "1640 Esther 1.12 - Queen Vashti Refuses to Obey Ahasuerus Command (Doré).jpg",
+  "timeline": 1640,
   "source": "File:114.Queen Vashti Refuses to Obey Ahasuerus' Command.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1950,8 +2132,8 @@
   "verse": 12
  },
  {
-  "file": "151 Esther 5.2 - Esther Before the King (Doré).jpg",
-  "timeline": 151,
+  "file": "1650 Esther 5.2 - Esther Before the King (Doré).jpg",
+  "timeline": 1650,
   "source": "File:115.Esther Before the King.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1963,8 +2145,8 @@
   "verse": 2
  },
  {
-  "file": "152 Esther 6.11 - The Triumph of Mordecai (Doré).jpg",
-  "timeline": 152,
+  "file": "1660 Esther 6.11 - The Triumph of Mordecai (Doré).jpg",
+  "timeline": 1660,
   "source": "File:116.The Triumph of Mordecai.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1976,8 +2158,8 @@
   "verse": 11
  },
  {
-  "file": "153 Esther 7.6 - Esther Accuses Haman (Doré).jpg",
-  "timeline": 153,
+  "file": "1670 Esther 7.6 - Esther Accuses Haman (Doré).jpg",
+  "timeline": 1670,
   "source": "File:117.Esther Accuses Haman.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -1989,8 +2171,8 @@
   "verse": 6
  },
  {
-  "file": "154 Ezra 7.13 - Artaxerxes Grants Freedom to the Jews (Doré).jpg",
-  "timeline": 154,
+  "file": "1680 Ezra 7.13 - Artaxerxes Grants Freedom to the Jews (Doré).jpg",
+  "timeline": 1680,
   "source": "File:106.Artaxerxes Grants Freedom to the Jews.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2002,8 +2184,8 @@
   "verse": 13
  },
  {
-  "file": "155 Ezra 9.5 - Ezra Kneels in Prayer (Doré).jpg",
-  "timeline": 155,
+  "file": "1690 Ezra 9.5 - Ezra Kneels in Prayer (Doré).jpg",
+  "timeline": 1690,
   "source": "File:107.Ezra Kneels in Prayer.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2015,8 +2197,8 @@
   "verse": 5
  },
  {
-  "file": "156 Nehemiah 2.13 - Nehemiah Views the Ruins of Jerusalems Walls (Doré).jpg",
-  "timeline": 156,
+  "file": "1700 Nehemiah 2.13 - Nehemiah Views the Ruins of Jerusalems Walls (Doré).jpg",
+  "timeline": 1700,
   "source": "File:108.Nehemiah Views the Ruins of Jerusalem's Walls.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2028,8 +2210,8 @@
   "verse": 13
  },
  {
-  "file": "157 Nehemiah 8.5 - Ezra Reads the Law to the People (Doré).jpg",
-  "timeline": 157,
+  "file": "1710 Nehemiah 8.5 - Ezra Reads the Law to the People (Doré).jpg",
+  "timeline": 1710,
   "source": "File:109.Ezra Reads the Law to the People.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2041,8 +2223,8 @@
   "verse": 5
  },
  {
-  "file": "158 2 Maccabees 3.25 - Heliodorus Is Cast Down (Doré).jpg",
-  "timeline": 158,
+  "file": "1720 2 Maccabees 3.25 - Heliodorus Is Cast Down (Doré).jpg",
+  "timeline": 1720,
   "source": "File:147.Heliodorus Is Cast Down.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2054,8 +2236,8 @@
   "verse": 25
  },
  {
-  "file": "159 2 Maccabees 5.2 - The Army Appears in the Heavens (Doré).jpg",
-  "timeline": 159,
+  "file": "1730 2 Maccabees 5.2 - The Army Appears in the Heavens (Doré).jpg",
+  "timeline": 1730,
   "source": "File:148.The Army Appears in the Heavens.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2067,8 +2249,8 @@
   "verse": 2
  },
  {
-  "file": "160 2 Maccabees 6.30 - The Martyrdom of Eleazar the Scribe (Doré).jpg",
-  "timeline": 160,
+  "file": "1740 2 Maccabees 6.30 - The Martyrdom of Eleazar the Scribe (Doré).jpg",
+  "timeline": 1740,
   "source": "File:149.The Martyrdom of Eleazar the Scribe.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2080,8 +2262,8 @@
   "verse": 30
  },
  {
-  "file": "161 2 Maccabees 7.20 - The Courage of a Mother (Doré).jpg",
-  "timeline": 161,
+  "file": "1750 2 Maccabees 7.20 - The Courage of a Mother (Doré).jpg",
+  "timeline": 1750,
   "source": "File:150.The Courage of a Mother.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2093,8 +2275,8 @@
   "verse": 20
  },
  {
-  "file": "162 1 Maccabees 2.24 - Mattathias and the Apostate (Doré).jpg",
-  "timeline": 162,
+  "file": "1760 1 Maccabees 2.24 - Mattathias and the Apostate (Doré).jpg",
+  "timeline": 1760,
   "source": "File:141.Mattathias and the Apostate.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2106,8 +2288,8 @@
   "verse": 24
  },
  {
-  "file": "163 1 Maccabees 2.27 - Matthias Appealing to Jewish Refugees (Doré).jpg",
-  "timeline": 163,
+  "file": "1770 1 Maccabees 2.27 - Matthias Appealing to Jewish Refugees (Doré).jpg",
+  "timeline": 1770,
   "source": "File:142.Matthias Appealing to Jewish Refugees.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2119,8 +2301,8 @@
   "verse": 27
  },
  {
-  "file": "164 2 Maccabees 9.7 - The Punishment of Antiochus (Doré).jpg",
-  "timeline": 164,
+  "file": "1780 2 Maccabees 9.7 - The Punishment of Antiochus (Doré).jpg",
+  "timeline": 1780,
   "source": "File:151.The Punishment of Antiochus.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2132,8 +2314,8 @@
   "verse": 7
  },
  {
-  "file": "165 1 Maccabees 5.43 - Judas Maccabeus Pursues Timotheus (Doré).jpg",
-  "timeline": 165,
+  "file": "1790 1 Maccabees 5.43 - Judas Maccabeus Pursues Timotheus (Doré).jpg",
+  "timeline": 1790,
   "source": "File:143.Judas Maccabeus Pursues Timotheus.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2145,8 +2327,8 @@
   "verse": 43
  },
  {
-  "file": "166 1 Maccabees 6.46 - The Death of Eleazar (Doré).jpg",
-  "timeline": 166,
+  "file": "1800 1 Maccabees 6.46 - The Death of Eleazar (Doré).jpg",
+  "timeline": 1800,
   "source": "File:144.The Death of Eleazar.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2158,8 +2340,8 @@
   "verse": 46
  },
  {
-  "file": "167 1 Maccabees 7.40 - Judas Maccabeus before the Army of Nicanor (Doré).jpg",
-  "timeline": 167,
+  "file": "1810 1 Maccabees 7.40 - Judas Maccabeus before the Army of Nicanor (Doré).jpg",
+  "timeline": 1810,
   "source": "File:145.Judas Maccabeus before the Army of Nicanor.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2171,8 +2353,8 @@
   "verse": 40
  },
  {
-  "file": "168 2 Maccabees 15.23 - The Angel Is Sent to Deliver Israel (Doré).jpg",
-  "timeline": 168,
+  "file": "1820 2 Maccabees 15.23 - The Angel Is Sent to Deliver Israel (Doré).jpg",
+  "timeline": 1820,
   "source": "File:152.The Angel Is Sent to Deliver Israel.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2184,8 +2366,8 @@
   "verse": 23
  },
  {
-  "file": "169 1 Maccabees 10.84 - Jonathan Destroys the Temple of Dagon (Doré).jpg",
-  "timeline": 169,
+  "file": "1830 1 Maccabees 10.84 - Jonathan Destroys the Temple of Dagon (Doré).jpg",
+  "timeline": 1830,
   "source": "File:146.Jonathan Destroys the Temple of Dagon.jpg",
   "kind": "dore-ot",
   "artist": "Gustave Doré",
@@ -2197,8 +2379,8 @@
   "verse": 84
  },
  {
-  "file": "170 Luke 1.28 - The Annunciation (Doré).jpg",
-  "timeline": 170,
+  "file": "1840 Luke 1.28 - The Annunciation (Doré).jpg",
+  "timeline": 1840,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89480043).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2210,8 +2392,8 @@
   "verse": 28
  },
  {
-  "file": "171 Luke 1.30 - The Annunciation (Tanner).jpg",
-  "timeline": 171,
+  "file": "1850 Luke 1.30 - The Annunciation (Tanner).jpg",
+  "timeline": 1850,
   "source": "File:Henry Ossawa Tanner - The Annunciation.jpg",
   "kind": "painting",
   "artist": "Henry Ossawa Tanner",
@@ -2223,8 +2405,21 @@
   "verse": 30
  },
  {
-  "file": "172 Luke 2.16 - The Nativity (Doré).jpg",
-  "timeline": 172,
+  "file": "1860 Luke 1.31 - The Annunciation (Leonardo).jpg",
+  "timeline": 1860,
+  "source": "File:Leonardo da Vinci - Annunciazione - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "Leonardo da Vinci",
+  "title": "The Annunciation",
+  "year": "c. 1472",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 1,
+  "verse": 31
+ },
+ {
+  "file": "1870 Luke 2.16 - The Nativity (Doré).jpg",
+  "timeline": 1870,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89480279).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2236,8 +2431,21 @@
   "verse": 16
  },
  {
-  "file": "173 Matthew 2.9 - The Wise Men Guided by the Star (Doré).jpg",
-  "timeline": 173,
+  "file": "1880 Luke 2.17 - The Adoration of the Shepherds (Honthorst).jpg",
+  "timeline": 1880,
+  "source": "File:Gerard van Honthorst - Adoration of the Shepherds (1622).jpg",
+  "kind": "painting",
+  "artist": "Gerard van Honthorst",
+  "title": "The Adoration of the Shepherds",
+  "year": "1622",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 2,
+  "verse": 17
+ },
+ {
+  "file": "1890 Matthew 2.9 - The Wise Men Guided by the Star (Doré).jpg",
+  "timeline": 1890,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89474948).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2249,8 +2457,8 @@
   "verse": 9
  },
  {
-  "file": "174 Matthew 2.11 - The Adoration of the Magi (Botticelli).jpg",
-  "timeline": 174,
+  "file": "1900 Matthew 2.11 - The Adoration of the Magi (Botticelli).jpg",
+  "timeline": 1900,
   "source": "File:Botticelli - Adoration of the Magi (Zanobi Altar) - Uffizi.jpg",
   "kind": "painting",
   "artist": "Sandro Botticelli",
@@ -2262,8 +2470,8 @@
   "verse": 11
  },
  {
-  "file": "175 Matthew 2.14 - The Flight into Egypt (Doré).jpg",
-  "timeline": 175,
+  "file": "1910 Matthew 2.14 - The Flight into Egypt (Doré).jpg",
+  "timeline": 1910,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475072).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2275,8 +2483,21 @@
   "verse": 14
  },
  {
-  "file": "176 Matthew 2.16 - The Massacre of the Innocents (Doré).jpg",
-  "timeline": 176,
+  "file": "1920 Matthew 2.15 - The Flight into Egypt (Giotto).jpg",
+  "timeline": 1920,
+  "source": "File:Giotto - Scrovegni - -20- - Flight into Egypt.jpg",
+  "kind": "painting",
+  "artist": "Giotto",
+  "title": "The Flight into Egypt",
+  "year": "c. 1305",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 2,
+  "verse": 15
+ },
+ {
+  "file": "1930 Matthew 2.16 - The Massacre of the Innocents (Doré).jpg",
+  "timeline": 1930,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475211).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2288,8 +2509,21 @@
   "verse": 16
  },
  {
-  "file": "177 Luke 2.46 - Jesus among the Teachers (Doré).jpg",
-  "timeline": 177,
+  "file": "1940 Matthew 2.17 - The Massacre of the Innocents (Rubens).jpg",
+  "timeline": 1940,
+  "source": "File:Peter Paul Rubens Massacre of the Innocents.jpg",
+  "kind": "painting",
+  "artist": "Peter Paul Rubens",
+  "title": "The Massacre of the Innocents",
+  "year": "c. 1611",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 2,
+  "verse": 17
+ },
+ {
+  "file": "1950 Luke 2.46 - Jesus among the Teachers (Doré).jpg",
+  "timeline": 1950,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89480558).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2301,8 +2535,21 @@
   "verse": 46
  },
  {
-  "file": "178 Matthew 3.1 - John the Baptist Preaching in the Wilderness (Doré).jpg",
-  "timeline": 178,
+  "file": "1960 Luke 2.47 - The Finding of the Saviour in the Temple (Hunt).jpg",
+  "timeline": 1960,
+  "source": "File:William Holman Hunt - The Finding of the Saviour in the Temple.jpg",
+  "kind": "painting",
+  "artist": "William Holman Hunt",
+  "title": "The Finding of the Saviour in the Temple",
+  "year": "1860",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 2,
+  "verse": 47
+ },
+ {
+  "file": "1970 Matthew 3.1 - John the Baptist Preaching in the Wilderness (Doré).jpg",
+  "timeline": 1970,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475438).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2314,8 +2561,8 @@
   "verse": 1
  },
  {
-  "file": "179 Matthew 3.16 - The Baptism of Jesus (Doré).jpg",
-  "timeline": 179,
+  "file": "1980 Matthew 3.16 - The Baptism of Jesus (Doré).jpg",
+  "timeline": 1980,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475624).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2327,8 +2574,34 @@
   "verse": 16
  },
  {
-  "file": "180 Matthew 4.8 - The Temptation of Jesus (Doré).jpg",
-  "timeline": 180,
+  "file": "1990 Matthew 3.17 - The Baptism of Christ (Verrocchio).jpg",
+  "timeline": 1990,
+  "source": "File:Andrea del Verrocchio, Leonardo da Vinci - Baptism of Christ - Uffizi.jpg",
+  "kind": "painting",
+  "artist": "Andrea del Verrocchio and Leonardo da Vinci",
+  "title": "The Baptism of Christ",
+  "year": "c. 1475",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 3,
+  "verse": 17
+ },
+ {
+  "file": "2000 Mark 1.10 - The Baptism of Christ (Piero).jpg",
+  "timeline": 2000,
+  "source": "File:Piero, battesimo di cristo 04.jpg",
+  "kind": "painting",
+  "artist": "Piero della Francesca",
+  "title": "The Baptism of Christ",
+  "year": "c. 1450",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 1,
+  "verse": 10
+ },
+ {
+  "file": "2010 Matthew 4.8 - The Temptation of Jesus (Doré).jpg",
+  "timeline": 2010,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475772).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2340,8 +2613,21 @@
   "verse": 8
  },
  {
-  "file": "181 John 2.1 - The Wedding at Cana (Doré).jpg",
-  "timeline": 181,
+  "file": "2020 Matthew 4.10 - The Temptation on the Mount (Duccio).jpg",
+  "timeline": 2020,
+  "source": "File:Duccio - The Temptation on the Mount.jpg",
+  "kind": "painting",
+  "artist": "Duccio",
+  "title": "The Temptation on the Mount",
+  "year": "c. 1310",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 4,
+  "verse": 10
+ },
+ {
+  "file": "2030 John 2.1 - The Wedding at Cana (Doré).jpg",
+  "timeline": 2030,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483276).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2353,8 +2639,21 @@
   "verse": 1
  },
  {
-  "file": "182 John 4.7 - Jesus and the Samaritan Woman (Doré).jpg",
-  "timeline": 182,
+  "file": "2040 John 2.9 - The Wedding at Cana (Veronese).jpg",
+  "timeline": 2040,
+  "source": "File:Paolo Veronese 008.jpg",
+  "kind": "painting",
+  "artist": "Paolo Veronese",
+  "title": "The Wedding at Cana",
+  "year": "1563",
+  "abbr": "Jn",
+  "book": "John",
+  "chapter": 2,
+  "verse": 9
+ },
+ {
+  "file": "2050 John 4.7 - Jesus and the Samaritan Woman (Doré).jpg",
+  "timeline": 2050,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483382).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2366,8 +2665,8 @@
   "verse": 7
  },
  {
-  "file": "183 Luke 4.16 - Jesus in the Synagogue (Doré).jpg",
-  "timeline": 183,
+  "file": "2060 Luke 4.16 - Jesus in the Synagogue (Doré).jpg",
+  "timeline": 2060,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89480773).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2379,8 +2678,8 @@
   "verse": 16
  },
  {
-  "file": "184 Luke 5.3 - Jesus Teaching by the Sea of Galilee (Doré).jpg",
-  "timeline": 184,
+  "file": "2070 Luke 5.3 - Jesus Teaching by the Sea of Galilee (Doré).jpg",
+  "timeline": 2070,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481200).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2392,8 +2691,8 @@
   "verse": 3
  },
  {
-  "file": "185 Luke 5.6 - The Miraculous Catch of Fish (Doré).jpg",
-  "timeline": 185,
+  "file": "2080 Luke 5.6 - The Miraculous Catch of Fish (Doré).jpg",
+  "timeline": 2080,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89480971).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2405,8 +2704,8 @@
   "verse": 6
  },
  {
-  "file": "186 Matthew 4.23 - Jesus Teaching the People (Doré).jpg",
-  "timeline": 186,
+  "file": "2090 Matthew 4.23 - Jesus Teaching the People (Doré).jpg",
+  "timeline": 2090,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89475971).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2418,8 +2717,8 @@
   "verse": 23
  },
  {
-  "file": "187 Matthew 4.24 - Jesus Healing the Sick (Doré).jpg",
-  "timeline": 187,
+  "file": "2100 Matthew 4.24 - Jesus Healing the Sick (Doré).jpg",
+  "timeline": 2100,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476181).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2431,8 +2730,8 @@
   "verse": 24
  },
  {
-  "file": "188 Matthew 9.9 - The Calling of Saint Matthew (Caravaggio).jpg",
-  "timeline": 188,
+  "file": "2110 Matthew 9.9 - The Calling of Saint Matthew (Caravaggio).jpg",
+  "timeline": 2110,
   "source": "File:The Calling of Saint Matthew-Caravaggo (1599-1600).jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -2444,8 +2743,8 @@
   "verse": 9
  },
  {
-  "file": "189 Matthew 12.1 - The Disciples Pluck Grain on the Sabbath (Doré).jpg",
-  "timeline": 189,
+  "file": "2120 Matthew 12.1 - The Disciples Pluck Grain on the Sabbath (Doré).jpg",
+  "timeline": 2120,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476651).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2457,8 +2756,8 @@
   "verse": 1
  },
  {
-  "file": "190 Matthew 5.1 - The Sermon on the Mount (Doré).jpg",
-  "timeline": 190,
+  "file": "2130 Matthew 5.1 - The Sermon on the Mount (Doré).jpg",
+  "timeline": 2130,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476389).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2470,8 +2769,8 @@
   "verse": 1
  },
  {
-  "file": "191 Matthew 5.2 - The Sermon on the Mount (Bloch).jpg",
-  "timeline": 191,
+  "file": "2140 Matthew 5.2 - The Sermon on the Mount (Bloch).jpg",
+  "timeline": 2140,
   "source": "File:Bloch-SermonOnTheMount.jpg",
   "kind": "painting",
   "artist": "Carl Bloch",
@@ -2483,8 +2782,8 @@
   "verse": 2
  },
  {
-  "file": "192 Luke 8.2 - The Repentant Magdalene (Doré).jpg",
-  "timeline": 192,
+  "file": "2150 Luke 8.2 - The Repentant Magdalene (Doré).jpg",
+  "timeline": 2150,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481384).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2496,8 +2795,8 @@
   "verse": 2
  },
  {
-  "file": "193 Mark 4.38 - The Storm on the Sea of Galilee (Rembrandt).jpg",
-  "timeline": 193,
+  "file": "2160 Mark 4.38 - The Storm on the Sea of Galilee (Rembrandt).jpg",
+  "timeline": 2160,
   "source": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -2509,8 +2808,8 @@
   "verse": 38
  },
  {
-  "file": "194 Mark 4.39 - Jesus Stills the Storm (Doré).jpg",
-  "timeline": 194,
+  "file": "2170 Mark 4.39 - Jesus Stills the Storm (Doré).jpg",
+  "timeline": 2170,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479109).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2522,8 +2821,8 @@
   "verse": 39
  },
  {
-  "file": "195 Luke 8.54 - The Raising of the Daughter of Jairus (Doré).jpg",
-  "timeline": 195,
+  "file": "2180 Luke 8.54 - The Raising of the Daughter of Jairus (Doré).jpg",
+  "timeline": 2180,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481515).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2535,8 +2834,8 @@
   "verse": 54
  },
  {
-  "file": "196 Matthew 9.32 - Jesus Heals a Mute Man (Doré).jpg",
-  "timeline": 196,
+  "file": "2190 Matthew 9.32 - Jesus Heals a Mute Man (Doré).jpg",
+  "timeline": 2190,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476500).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2548,8 +2847,8 @@
   "verse": 32
  },
  {
-  "file": "197 Matthew 14.19 - Jesus Feeds the Multitude (Doré).jpg",
-  "timeline": 197,
+  "file": "2200 Matthew 14.19 - Jesus Feeds the Multitude (Doré).jpg",
+  "timeline": 2200,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476956).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2561,8 +2860,8 @@
   "verse": 19
  },
  {
-  "file": "198 Matthew 14.25 - Jesus Walks on the Sea (Doré).jpg",
-  "timeline": 198,
+  "file": "2210 Matthew 14.25 - Jesus Walks on the Sea (Doré).jpg",
+  "timeline": 2210,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89476805).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2574,8 +2873,21 @@
   "verse": 25
  },
  {
-  "file": "199 Matthew 17.2 - The Transfiguration (Doré).jpg",
-  "timeline": 199,
+  "file": "2220 Matthew 15.14 - The Blind Leading the Blind (Bruegel).jpg",
+  "timeline": 2220,
+  "source": "File:Pieter Bruegel the Elder (1568) The Blind Leading the Blind.jpg",
+  "kind": "painting",
+  "artist": "Pieter Bruegel the Elder",
+  "title": "The Blind Leading the Blind",
+  "year": "1568",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 15,
+  "verse": 14
+ },
+ {
+  "file": "2230 Matthew 17.2 - The Transfiguration (Doré).jpg",
+  "timeline": 2230,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89477161).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2587,8 +2899,8 @@
   "verse": 2
  },
  {
-  "file": "200 Mark 9.2 - The Transfiguration (Raphael).jpg",
-  "timeline": 200,
+  "file": "2240 Mark 9.2 - The Transfiguration (Raphael).jpg",
+  "timeline": 2240,
   "source": "File:Transfiguration Raphael.jpg",
   "kind": "painting",
   "artist": "Raphael",
@@ -2600,8 +2912,8 @@
   "verse": 2
  },
  {
-  "file": "201 Matthew 17.18 - Jesus Heals a Boy with a Demon (Doré).jpg",
-  "timeline": 201,
+  "file": "2250 Matthew 17.18 - Jesus Heals a Boy with a Demon (Doré).jpg",
+  "timeline": 2250,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89477370).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2613,8 +2925,8 @@
   "verse": 18
  },
  {
-  "file": "202 John 8.11 - Jesus and the Woman Taken in Adultery (Doré).jpg",
-  "timeline": 202,
+  "file": "2260 John 8.11 - Jesus and the Woman Taken in Adultery (Doré).jpg",
+  "timeline": 2260,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483469).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2626,8 +2938,8 @@
   "verse": 11
  },
  {
-  "file": "203 Luke 10.33 - The Good Samaritan (Doré).jpg",
-  "timeline": 203,
+  "file": "2270 Luke 10.33 - The Good Samaritan (Doré).jpg",
+  "timeline": 2270,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481635).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2639,8 +2951,8 @@
   "verse": 33
  },
  {
-  "file": "204 Luke 10.34 - The Good Samaritan Arrives at the Inn (Doré).jpg",
-  "timeline": 204,
+  "file": "2280 Luke 10.34 - The Good Samaritan Arrives at the Inn (Doré).jpg",
+  "timeline": 2280,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481730).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2652,8 +2964,21 @@
   "verse": 34
  },
  {
-  "file": "205 Luke 10.39 - Jesus with Martha and Mary (Doré).jpg",
-  "timeline": 205,
+  "file": "2290 Luke 10.35 - The Good Samaritan after Delacroix (VanGogh).jpg",
+  "timeline": 2290,
+  "source": "File:Vincent Willem van Gogh 022.jpg",
+  "kind": "painting",
+  "artist": "Vincent van Gogh",
+  "title": "The Good Samaritan (after Delacroix)",
+  "year": "1890",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 10,
+  "verse": 35
+ },
+ {
+  "file": "2300 Luke 10.39 - Jesus with Martha and Mary (Doré).jpg",
+  "timeline": 2300,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89481903).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2665,8 +2990,21 @@
   "verse": 39
  },
  {
-  "file": "206 Luke 15.20 - The Return of the Prodigal Son (Doré).jpg",
-  "timeline": 206,
+  "file": "2310 Luke 10.41 - Christ in the House of Martha and Mary (Vermeer).jpg",
+  "timeline": 2310,
+  "source": "File:Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "Johannes Vermeer",
+  "title": "Christ in the House of Martha and Mary",
+  "year": "c. 1655",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 10,
+  "verse": 41
+ },
+ {
+  "file": "2320 Luke 15.20 - The Return of the Prodigal Son (Doré).jpg",
+  "timeline": 2320,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482051).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2678,8 +3016,8 @@
   "verse": 20
  },
  {
-  "file": "207 Luke 15.20 - The Prodigal Son in the Arms of His Father (Doré).jpg",
-  "timeline": 207,
+  "file": "2330 Luke 15.20 - The Prodigal Son in the Arms of His Father (Doré).jpg",
+  "timeline": 2330,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482272).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2691,8 +3029,8 @@
   "verse": 20
  },
  {
-  "file": "208 Luke 15.22 - The Return of the Prodigal Son (Rembrandt).jpg",
-  "timeline": 208,
+  "file": "2340 Luke 15.22 - The Return of the Prodigal Son (Rembrandt).jpg",
+  "timeline": 2340,
   "source": "File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg",
   "kind": "painting",
   "artist": "Rembrandt",
@@ -2704,8 +3042,8 @@
   "verse": 22
  },
  {
-  "file": "209 Luke 16.20 - Lazarus and the Rich Man (Doré).jpg",
-  "timeline": 209,
+  "file": "2350 Luke 16.20 - Lazarus and the Rich Man (Doré).jpg",
+  "timeline": 2350,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482442).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2717,8 +3055,8 @@
   "verse": 20
  },
  {
-  "file": "210 Luke 18.13 - The Pharisee and the Tax Collector (Doré).jpg",
-  "timeline": 210,
+  "file": "2360 Luke 18.13 - The Pharisee and the Tax Collector (Doré).jpg",
+  "timeline": 2360,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482647).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2730,8 +3068,8 @@
   "verse": 13
  },
  {
-  "file": "211 Mark 10.14 - Jesus Blesses the Little Children (Doré).jpg",
-  "timeline": 211,
+  "file": "2370 Mark 10.14 - Jesus Blesses the Little Children (Doré).jpg",
+  "timeline": 2370,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479213).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2743,8 +3081,8 @@
   "verse": 14
  },
  {
-  "file": "212 John 11.43 - The Raising of Lazarus (Doré).jpg",
-  "timeline": 212,
+  "file": "2380 John 11.43 - The Raising of Lazarus (Doré).jpg",
+  "timeline": 2380,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483578).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2756,8 +3094,8 @@
   "verse": 43
  },
  {
-  "file": "213 Matthew 21.8 - The Entry into Jerusalem (Doré).jpg",
-  "timeline": 213,
+  "file": "2390 Matthew 21.8 - The Entry into Jerusalem (Doré).jpg",
+  "timeline": 2390,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89477540).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2769,8 +3107,8 @@
   "verse": 8
  },
  {
-  "file": "214 Mark 11.15 - Jesus Drives the Merchants from the Temple (Doré).jpg",
-  "timeline": 214,
+  "file": "2400 Mark 11.15 - Jesus Drives the Merchants from the Temple (Doré).jpg",
+  "timeline": 2400,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479335).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2782,8 +3120,8 @@
   "verse": 15
  },
  {
-  "file": "215 Matthew 22.21 - The Tribute Money (Doré).jpg",
-  "timeline": 215,
+  "file": "2410 Matthew 22.21 - The Tribute Money (Doré).jpg",
+  "timeline": 2410,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89477737).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2795,8 +3133,8 @@
   "verse": 21
  },
  {
-  "file": "216 Mark 12.42 - The Widows Mite (Doré).jpg",
-  "timeline": 216,
+  "file": "2420 Mark 12.42 - The Widows Mite (Doré).jpg",
+  "timeline": 2420,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479480).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2808,8 +3146,8 @@
   "verse": 42
  },
  {
-  "file": "217 Matthew 26.26 - The Last Supper (Doré).jpg",
-  "timeline": 217,
+  "file": "2430 Matthew 26.26 - The Last Supper (Doré).jpg",
+  "timeline": 2430,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89478051).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2821,8 +3159,8 @@
   "verse": 26
  },
  {
-  "file": "218 John 13.21 - The Last Supper (Leonardo).jpg",
-  "timeline": 218,
+  "file": "2440 John 13.21 - The Last Supper (Leonardo).jpg",
+  "timeline": 2440,
   "source": "File:Última Cena - Da Vinci 5.jpg",
   "kind": "painting",
   "artist": "Leonardo da Vinci",
@@ -2834,8 +3172,21 @@
   "verse": 21
  },
  {
-  "file": "219 Matthew 26.39 - Jesus Praying on the Mount of Olives (Doré).jpg",
-  "timeline": 219,
+  "file": "2450 Luke 22.19 - The Last Supper (Tintoretto).jpg",
+  "timeline": 2450,
+  "source": "File:Jacopo Tintoretto - The Last Supper - WGA22649.jpg",
+  "kind": "painting",
+  "artist": "Tintoretto",
+  "title": "The Last Supper",
+  "year": "1594",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 22,
+  "verse": 19
+ },
+ {
+  "file": "2460 Matthew 26.39 - Jesus Praying on the Mount of Olives (Doré).jpg",
+  "timeline": 2460,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89478813).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2847,8 +3198,8 @@
   "verse": 39
  },
  {
-  "file": "220 Luke 22.41 - Christ in the Garden (Doré).jpg",
-  "timeline": 220,
+  "file": "2470 Luke 22.41 - Christ in the Garden (Doré).jpg",
+  "timeline": 2470,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482762).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2860,8 +3211,21 @@
   "verse": 41
  },
  {
-  "file": "221 Matthew 26.49 - The Judas Kiss (Doré).jpg",
-  "timeline": 221,
+  "file": "2480 Mark 14.35 - The Agony in the Garden (Mantegna).jpg",
+  "timeline": 2480,
+  "source": "File:Andrea Mantegna 036.jpg",
+  "kind": "painting",
+  "artist": "Andrea Mantegna",
+  "title": "The Agony in the Garden",
+  "year": "c. 1459",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 14,
+  "verse": 35
+ },
+ {
+  "file": "2490 Matthew 26.49 - The Judas Kiss (Doré).jpg",
+  "timeline": 2490,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89478636).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2873,8 +3237,21 @@
   "verse": 49
  },
  {
-  "file": "222 Mark 14.46 - The Taking of Christ (Caravaggio).jpg",
-  "timeline": 222,
+  "file": "2500 Mark 14.45 - The Kiss of Judas (Giotto).jpg",
+  "timeline": 2500,
+  "source": "File:Giotto - Scrovegni - -31- - Kiss of Judas.jpg",
+  "kind": "painting",
+  "artist": "Giotto",
+  "title": "The Kiss of Judas",
+  "year": "c. 1305",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 14,
+  "verse": 45
+ },
+ {
+  "file": "2510 Mark 14.46 - The Taking of Christ (Caravaggio).jpg",
+  "timeline": 2510,
   "source": "File:The Taking of Christ-Caravaggio (c.1602).jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -2886,8 +3263,8 @@
   "verse": 46
  },
  {
-  "file": "223 Matthew 26.69 - Peter Denies Jesus (Doré).jpg",
-  "timeline": 223,
+  "file": "2520 Matthew 26.69 - Peter Denies Jesus (Doré).jpg",
+  "timeline": 2520,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89478925).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2899,8 +3276,21 @@
   "verse": 69
  },
  {
-  "file": "224 John 19.1 - The Scourging of Jesus (Doré).jpg",
-  "timeline": 224,
+  "file": "2530 Luke 22.57 - The Denial of Saint Peter (Caravaggio).jpg",
+  "timeline": 2530,
+  "source": "File:The Denial of Saint Peter-Caravaggio (1610).jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "The Denial of Saint Peter",
+  "year": "c. 1610",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 22,
+  "verse": 57
+ },
+ {
+  "file": "2540 John 19.1 - The Scourging of Jesus (Doré).jpg",
+  "timeline": 2540,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483694).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2912,8 +3302,21 @@
   "verse": 1
  },
  {
-  "file": "225 John 19.2 - Christ Crowned with Thorns (Doré).jpg",
-  "timeline": 225,
+  "file": "2550 Mark 15.15 - The Flagellation of Christ (Caravaggio).jpg",
+  "timeline": 2550,
+  "source": "File:Caravaggio - La Flagellazione di Cristo.jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "The Flagellation of Christ",
+  "year": "1607",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 15,
+  "verse": 15
+ },
+ {
+  "file": "2560 John 19.2 - Christ Crowned with Thorns (Doré).jpg",
+  "timeline": 2560,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483870).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2925,8 +3328,21 @@
   "verse": 2
  },
  {
-  "file": "226 Matthew 27.29 - Christ Mocked (Doré).jpg",
-  "timeline": 226,
+  "file": "2570 Mark 15.17 - The Crowning with Thorns (Caravaggio).jpg",
+  "timeline": 2570,
+  "source": "File:The Crowning with Thorns-Caravaggio (1602).jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "The Crowning with Thorns",
+  "year": "c. 1603",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 15,
+  "verse": 17
+ },
+ {
+  "file": "2580 Matthew 27.29 - Christ Mocked (Doré).jpg",
+  "timeline": 2580,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89478982).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2938,8 +3354,8 @@
   "verse": 29
  },
  {
-  "file": "227 John 19.5 - Pilate Presents Christ to the People (Doré).jpg",
-  "timeline": 227,
+  "file": "2590 John 19.5 - Pilate Presents Christ to the People (Doré).jpg",
+  "timeline": 2590,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483941).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2951,8 +3367,21 @@
   "verse": 5
  },
  {
-  "file": "228 Luke 23.26 - Jesus Falls beneath the Cross (Doré).jpg",
-  "timeline": 228,
+  "file": "2600 John 19.5 - Ecce Homo (Ciseri).jpg",
+  "timeline": 2600,
+  "source": "File:Eccehomo1.jpg",
+  "kind": "painting",
+  "artist": "Antonio Ciseri",
+  "title": "Ecce Homo",
+  "year": "1871",
+  "abbr": "Jn",
+  "book": "John",
+  "chapter": 19,
+  "verse": 5
+ },
+ {
+  "file": "2610 Luke 23.26 - Jesus Falls beneath the Cross (Doré).jpg",
+  "timeline": 2610,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89482940).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2964,8 +3393,21 @@
   "verse": 26
  },
  {
-  "file": "229 John 19.18 - The Nailing to the Cross (Doré).jpg",
-  "timeline": 229,
+  "file": "2620 Luke 23.27 - Christ Carrying the Cross (Bosch).jpg",
+  "timeline": 2620,
+  "source": "File:Jheronimus Bosch or follower 001.jpg",
+  "kind": "painting",
+  "artist": "Hieronymus Bosch",
+  "title": "Christ Carrying the Cross",
+  "year": "c. 1510",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 23,
+  "verse": 27
+ },
+ {
+  "file": "2630 John 19.18 - The Nailing to the Cross (Doré).jpg",
+  "timeline": 2630,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484137).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2977,8 +3419,8 @@
   "verse": 18
  },
  {
-  "file": "230 John 19.18 - The Raising of the Cross (Doré).jpg",
-  "timeline": 230,
+  "file": "2640 John 19.18 - The Raising of the Cross (Doré).jpg",
+  "timeline": 2640,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484283).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -2990,8 +3432,8 @@
   "verse": 18
  },
  {
-  "file": "231 Luke 23.44 - Darkness at the Crucifixion (Doré).jpg",
-  "timeline": 231,
+  "file": "2650 Luke 23.44 - Darkness at the Crucifixion (Doré).jpg",
+  "timeline": 2650,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483040).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3003,8 +3445,8 @@
   "verse": 44
  },
  {
-  "file": "232 John 19.30 - Christ Crucified (Velazquez).jpg",
-  "timeline": 232,
+  "file": "2660 John 19.30 - Christ Crucified (Velazquez).jpg",
+  "timeline": 2660,
   "source": "File:Cristo crucificado.jpg",
   "kind": "painting",
   "artist": "Diego Velázquez",
@@ -3016,8 +3458,21 @@
   "verse": 30
  },
  {
-  "file": "233 Matthew 27.50 - The Death of Christ (Doré).jpg",
-  "timeline": 233,
+  "file": "2670 Mark 15.37 - The Crucifixion Isenheim Altarpiece (Grunewald).jpg",
+  "timeline": 2670,
+  "source": "File:Mathis Gothart Grünewald 022.jpg",
+  "kind": "painting",
+  "artist": "Matthias Grünewald",
+  "title": "The Crucifixion (Isenheim Altarpiece)",
+  "year": "c. 1515",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 15,
+  "verse": 37
+ },
+ {
+  "file": "2680 Matthew 27.50 - The Death of Christ (Doré).jpg",
+  "timeline": 2680,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479023).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3029,8 +3484,8 @@
   "verse": 50
  },
  {
-  "file": "234 John 19.38 - The Descent from the Cross (Doré).jpg",
-  "timeline": 234,
+  "file": "2690 John 19.38 - The Descent from the Cross (Doré).jpg",
+  "timeline": 2690,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484429).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3042,8 +3497,34 @@
   "verse": 38
  },
  {
-  "file": "235 John 19.40 - The Dead Christ (Doré).jpg",
-  "timeline": 235,
+  "file": "2700 Mark 15.46 - The Descent from the Cross (Rubens).jpg",
+  "timeline": 2700,
+  "source": "File:Descent from the Cross (Rubens) July 2015-1a.jpg",
+  "kind": "painting",
+  "artist": "Peter Paul Rubens",
+  "title": "The Descent from the Cross",
+  "year": "1614",
+  "abbr": "Mk",
+  "book": "Mark",
+  "chapter": 15,
+  "verse": 46
+ },
+ {
+  "file": "2710 Luke 23.53 - The Descent from the Cross (Weyden).jpg",
+  "timeline": 2710,
+  "source": "File:El Descendimiento, by Rogier van der Weyden, from Prado in Google Earth.jpg",
+  "kind": "painting",
+  "artist": "Rogier van der Weyden",
+  "title": "The Descent from the Cross",
+  "year": "c. 1435",
+  "abbr": "Lk",
+  "book": "Luke",
+  "chapter": 23,
+  "verse": 53
+ },
+ {
+  "file": "2720 John 19.40 - The Dead Christ (Doré).jpg",
+  "timeline": 2720,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484501).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3055,8 +3536,21 @@
   "verse": 40
  },
  {
-  "file": "236 John 19.41 - The Burial of Christ (Doré).jpg",
-  "timeline": 236,
+  "file": "2730 Matthew 27.59 - Lamentation over the Dead Christ (Mantegna).jpg",
+  "timeline": 2730,
+  "source": "File:The dead Christ and three mourners, by Andrea Mantegna.jpg",
+  "kind": "painting",
+  "artist": "Andrea Mantegna",
+  "title": "Lamentation over the Dead Christ",
+  "year": "c. 1480",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 27,
+  "verse": 59
+ },
+ {
+  "file": "2740 John 19.41 - The Burial of Christ (Doré).jpg",
+  "timeline": 2740,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484603).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3068,8 +3562,34 @@
   "verse": 41
  },
  {
-  "file": "237 Mark 16.5 - The Angel and the Holy Women at the Tomb (Doré).jpg",
-  "timeline": 237,
+  "file": "2750 John 19.42 - The Entombment of Christ (Caravaggio).jpg",
+  "timeline": 2750,
+  "source": "File:The Entombment of Christ-Caravaggio (c.1602-3).jpg",
+  "kind": "painting",
+  "artist": "Caravaggio",
+  "title": "The Entombment of Christ",
+  "year": "c. 1603",
+  "abbr": "Jn",
+  "book": "John",
+  "chapter": 19,
+  "verse": 42
+ },
+ {
+  "file": "2760 Matthew 28.6 - The Resurrection (Piero).jpg",
+  "timeline": 2760,
+  "source": "File:Piero della Francesca - Resurrection - WGA17609.jpg",
+  "kind": "painting",
+  "artist": "Piero della Francesca",
+  "title": "The Resurrection",
+  "year": "c. 1465",
+  "abbr": "Mt",
+  "book": "Matthew",
+  "chapter": 28,
+  "verse": 6
+ },
+ {
+  "file": "2770 Mark 16.5 - The Angel and the Holy Women at the Tomb (Doré).jpg",
+  "timeline": 2770,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479571).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3081,8 +3601,8 @@
   "verse": 5
  },
  {
-  "file": "238 Luke 24.15 - Jesus and the Disciples on the Road to Emmaus (Doré).jpg",
-  "timeline": 238,
+  "file": "2780 Luke 24.15 - Jesus and the Disciples on the Road to Emmaus (Doré).jpg",
+  "timeline": 2780,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89483147).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3094,8 +3614,8 @@
   "verse": 15
  },
  {
-  "file": "239 Luke 24.30 - The Supper at Emmaus (Caravaggio).jpg",
-  "timeline": 239,
+  "file": "2790 Luke 24.30 - The Supper at Emmaus (Caravaggio).jpg",
+  "timeline": 2790,
   "source": "File:1602-3 Caravaggio,Supper at Emmaus National Gallery, London.jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -3107,8 +3627,8 @@
   "verse": 30
  },
  {
-  "file": "240 John 20.27 - The Incredulity of Saint Thomas (Caravaggio).jpg",
-  "timeline": 240,
+  "file": "2800 John 20.27 - The Incredulity of Saint Thomas (Caravaggio).jpg",
+  "timeline": 2800,
   "source": "File:The Incredulity of Saint Thomas-Caravaggio (1601-2).jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -3120,8 +3640,8 @@
   "verse": 27
  },
  {
-  "file": "241 John 21.6 - The Miraculous Draught of Fishes (Raphael).jpg",
-  "timeline": 241,
+  "file": "2810 John 21.6 - The Miraculous Draught of Fishes (Raphael).jpg",
+  "timeline": 2810,
   "source": "File:V&A - Raphael, The Miraculous Draught of Fishes (1515).jpg",
   "kind": "painting",
   "artist": "Raphael",
@@ -3133,8 +3653,8 @@
   "verse": 6
  },
  {
-  "file": "242 Mark 16.19 - The Ascension (Doré).jpg",
-  "timeline": 242,
+  "file": "2820 Mark 16.19 - The Ascension (Doré).jpg",
+  "timeline": 2820,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89479729).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3146,8 +3666,8 @@
   "verse": 19
  },
  {
-  "file": "243 Acts of the Apostles 2.3 - The Descent of the Holy Spirit (Doré).jpg",
-  "timeline": 243,
+  "file": "2830 Acts of the Apostles 2.3 - The Descent of the Holy Spirit (Doré).jpg",
+  "timeline": 2830,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484689).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3159,8 +3679,8 @@
   "verse": 3
  },
  {
-  "file": "244 Acts of the Apostles 2.4 - The Apostles Preaching the Gospel (Doré).jpg",
-  "timeline": 244,
+  "file": "2840 Acts of the Apostles 2.4 - The Apostles Preaching the Gospel (Doré).jpg",
+  "timeline": 2840,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484816).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3172,8 +3692,8 @@
   "verse": 4
  },
  {
-  "file": "245 Acts of the Apostles 3.6 - Peter and John Heal the Lame Man (Doré).jpg",
-  "timeline": 245,
+  "file": "2850 Acts of the Apostles 3.6 - Peter and John Heal the Lame Man (Doré).jpg",
+  "timeline": 2850,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89484920).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3185,8 +3705,34 @@
   "verse": 6
  },
  {
-  "file": "246 Acts of the Apostles 7.58 - The Martyrdom of Stephen (Doré).jpg",
-  "timeline": 246,
+  "file": "2860 Acts of the Apostles 3.7 - The Healing of the Lame Man (Raphael).jpg",
+  "timeline": 2860,
+  "source": "File:V&A - Raphael, The Healing of the Lame Man (1515).jpg",
+  "kind": "painting",
+  "artist": "Raphael",
+  "title": "The Healing of the Lame Man",
+  "year": "1515",
+  "abbr": "Acts",
+  "book": "Acts of the Apostles",
+  "chapter": 3,
+  "verse": 7
+ },
+ {
+  "file": "2870 Acts of the Apostles 5.5 - The Death of Ananias (Raphael).jpg",
+  "timeline": 2870,
+  "source": "File:V&A - Raphael, The Death of Ananias (1515).jpg",
+  "kind": "painting",
+  "artist": "Raphael",
+  "title": "The Death of Ananias",
+  "year": "1515",
+  "abbr": "Acts",
+  "book": "Acts of the Apostles",
+  "chapter": 5,
+  "verse": 5
+ },
+ {
+  "file": "2880 Acts of the Apostles 7.58 - The Martyrdom of Stephen (Doré).jpg",
+  "timeline": 2880,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485178).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3198,8 +3744,8 @@
   "verse": 58
  },
  {
-  "file": "247 Acts of the Apostles 9.3 - The Conversion of Saul (Doré).jpg",
-  "timeline": 247,
+  "file": "2890 Acts of the Apostles 9.3 - The Conversion of Saul (Doré).jpg",
+  "timeline": 2890,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485292).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3211,8 +3757,8 @@
   "verse": 3
  },
  {
-  "file": "248 Acts of the Apostles 9.4 - The Conversion on the Way to Damascus (Caravaggio).jpg",
-  "timeline": 248,
+  "file": "2900 Acts of the Apostles 9.4 - The Conversion on the Way to Damascus (Caravaggio).jpg",
+  "timeline": 2900,
   "source": "File:Conversion on the Way to Damascus-Caravaggio (c.1600-1).jpg",
   "kind": "painting",
   "artist": "Caravaggio",
@@ -3224,8 +3770,8 @@
   "verse": 4
  },
  {
-  "file": "249 Acts of the Apostles 10.25 - Peter in the House of Cornelius (Doré).jpg",
-  "timeline": 249,
+  "file": "2910 Acts of the Apostles 10.25 - Peter in the House of Cornelius (Doré).jpg",
+  "timeline": 2910,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485361).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3237,8 +3783,8 @@
   "verse": 25
  },
  {
-  "file": "250 Acts of the Apostles 12.7 - The Deliverance of Peter (Doré).jpg",
-  "timeline": 250,
+  "file": "2920 Acts of the Apostles 12.7 - The Deliverance of Peter (Doré).jpg",
+  "timeline": 2920,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485423).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3250,8 +3796,34 @@
   "verse": 7
  },
  {
-  "file": "251 Acts of the Apostles 17.2 - Paul Preaching at Thessalonica (Doré).jpg",
-  "timeline": 251,
+  "file": "2930 Acts of the Apostles 13.11 - The Conversion of the Proconsul (Raphael).jpg",
+  "timeline": 2930,
+  "source": "File:V&A - Raphael, The Conversion of the Proconsul (1515).jpg",
+  "kind": "painting",
+  "artist": "Raphael",
+  "title": "The Conversion of the Proconsul",
+  "year": "1515",
+  "abbr": "Acts",
+  "book": "Acts of the Apostles",
+  "chapter": 13,
+  "verse": 11
+ },
+ {
+  "file": "2940 Acts of the Apostles 14.13 - The Sacrifice at Lystra (Raphael).jpg",
+  "timeline": 2940,
+  "source": "File:V&A - Raphael, The Sacrifice at Lystra (1515).jpg",
+  "kind": "painting",
+  "artist": "Raphael",
+  "title": "The Sacrifice at Lystra",
+  "year": "1515",
+  "abbr": "Acts",
+  "book": "Acts of the Apostles",
+  "chapter": 14,
+  "verse": 13
+ },
+ {
+  "file": "2950 Acts of the Apostles 17.2 - Paul Preaching at Thessalonica (Doré).jpg",
+  "timeline": 2950,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485452).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3263,8 +3835,8 @@
   "verse": 2
  },
  {
-  "file": "252 Acts of the Apostles 17.22 - Saint Paul Preaching in Athens (Raphael).jpg",
-  "timeline": 252,
+  "file": "2960 Acts of the Apostles 17.22 - Saint Paul Preaching in Athens (Raphael).jpg",
+  "timeline": 2960,
   "source": "File:V&A - Raphael, St Paul Preaching in Athens (1515).jpg",
   "kind": "painting",
   "artist": "Raphael",
@@ -3276,8 +3848,8 @@
   "verse": 22
  },
  {
-  "file": "253 Acts of the Apostles 19.19 - Paul at Ephesus (Doré).jpg",
-  "timeline": 253,
+  "file": "2970 Acts of the Apostles 19.19 - Paul at Ephesus (Doré).jpg",
+  "timeline": 2970,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485605).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3289,8 +3861,8 @@
   "verse": 19
  },
  {
-  "file": "254 Acts of the Apostles 21.30 - Paul Seized in the Temple (Doré).jpg",
-  "timeline": 254,
+  "file": "2980 Acts of the Apostles 21.30 - Paul Seized in the Temple (Doré).jpg",
+  "timeline": 2980,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485728).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3302,8 +3874,8 @@
   "verse": 30
  },
  {
-  "file": "255 Acts of the Apostles 27.44 - Paul Shipwrecked on Malta (Doré).jpg",
-  "timeline": 255,
+  "file": "2990 Acts of the Apostles 27.44 - Paul Shipwrecked on Malta (Doré).jpg",
+  "timeline": 2990,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485783).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3315,8 +3887,8 @@
   "verse": 44
  },
  {
-  "file": "256 Revelation 1.9 - John on Patmos (Doré).jpg",
-  "timeline": 256,
+  "file": "3000 Revelation 1.9 - John on Patmos (Doré).jpg",
+  "timeline": 3000,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89485903).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3328,8 +3900,8 @@
   "verse": 9
  },
  {
-  "file": "257 Revelation 3.20 - The Light of the World (Hunt).jpg",
-  "timeline": 257,
+  "file": "3010 Revelation 3.20 - The Light of the World (Hunt).jpg",
+  "timeline": 3010,
   "source": "File:Hunt Light of the World.jpg",
   "kind": "painting",
   "artist": "William Holman Hunt",
@@ -3341,8 +3913,8 @@
   "verse": 20
  },
  {
-  "file": "258 Revelation 6.8 - The Four Horsemen of the Apocalypse (Durer).jpg",
-  "timeline": 258,
+  "file": "3020 Revelation 6.8 - The Four Horsemen of the Apocalypse (Durer).jpg",
+  "timeline": 3020,
   "source": "File:Durer Revelation Four Riders.jpg",
   "kind": "painting",
   "artist": "Albrecht Dürer",
@@ -3354,8 +3926,8 @@
   "verse": 8
  },
  {
-  "file": "259 Revelation 6.17 - The Great Day of His Wrath (Martin).jpg",
-  "timeline": 259,
+  "file": "3030 Revelation 6.17 - The Great Day of His Wrath (Martin).jpg",
+  "timeline": 3030,
   "source": "File:John Martin - The Great Day of His Wrath - Google Art Project.jpg",
   "kind": "painting",
   "artist": "John Martin",
@@ -3367,8 +3939,21 @@
   "verse": 17
  },
  {
-  "file": "260 Revelation 12.1 - The Woman Crowned with Stars (Doré).jpg",
-  "timeline": 260,
+  "file": "3040 Revelation 7.9 - The Adoration of the Mystic Lamb Ghent Altarpiece (Eyck).jpg",
+  "timeline": 3040,
+  "source": "File:Lamgods open.jpg",
+  "kind": "painting",
+  "artist": "Jan and Hubert van Eyck",
+  "title": "The Adoration of the Mystic Lamb (Ghent Altarpiece)",
+  "year": "1432",
+  "abbr": "Rv",
+  "book": "Revelation",
+  "chapter": 7,
+  "verse": 9
+ },
+ {
+  "file": "3050 Revelation 12.1 - The Woman Crowned with Stars (Doré).jpg",
+  "timeline": 3050,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89486085).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3380,8 +3965,8 @@
   "verse": 1
  },
  {
-  "file": "261 Revelation 18.2 - Babylon Fallen (Doré).jpg",
-  "timeline": 261,
+  "file": "3060 Revelation 18.2 - Babylon Fallen (Doré).jpg",
+  "timeline": 3060,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89486816).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3393,8 +3978,8 @@
   "verse": 2
  },
  {
-  "file": "262 Revelation 20.11 - The Last Judgment (Doré).jpg",
-  "timeline": 262,
+  "file": "3070 Revelation 20.11 - The Last Judgment (Doré).jpg",
+  "timeline": 3070,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89486421).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
@@ -3406,8 +3991,8 @@
   "verse": 11
  },
  {
-  "file": "263 Matthew 25.31 - The Last Judgment (Michelangelo).jpg",
-  "timeline": 263,
+  "file": "3080 Matthew 25.31 - The Last Judgment (Michelangelo).jpg",
+  "timeline": 3080,
   "source": "File:Last Judgement (Michelangelo).jpg",
   "kind": "painting",
   "artist": "Michelangelo",
@@ -3419,8 +4004,34 @@
   "verse": 31
  },
  {
-  "file": "264 Revelation 21.10 - The New Jerusalem (Doré).jpg",
-  "timeline": 264,
+  "file": "3090 Revelation 20.12 - The Last Judgement (Martin).jpg",
+  "timeline": 3090,
+  "source": "File:John Martin - The Last Judgement - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "John Martin",
+  "title": "The Last Judgement",
+  "year": "1853",
+  "abbr": "Rv",
+  "book": "Revelation",
+  "chapter": 20,
+  "verse": 12
+ },
+ {
+  "file": "3100 Revelation 21.1 - The Plains of Heaven (Martin).jpg",
+  "timeline": 3100,
+  "source": "File:John Martin - The Plains of Heaven - Google Art Project.jpg",
+  "kind": "painting",
+  "artist": "John Martin",
+  "title": "The Plains of Heaven",
+  "year": "1853",
+  "abbr": "Rv",
+  "book": "Revelation",
+  "chapter": 21,
+  "verse": 1
+ },
+ {
+  "file": "3110 Revelation 21.10 - The New Jerusalem (Doré).jpg",
+  "timeline": 3110,
   "source": "File:Pismo Swiete Starego i Nowego Testamentu. T. 2 1874 (89486509).jpg",
   "kind": "dore-nt",
   "artist": "Gustave Doré",
