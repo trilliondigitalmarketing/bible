@@ -7,7 +7,8 @@ overview adds nothing to the graph. Run after fix-nrsvue.py, from the vault root
     python3 _tools/bg2obs-nrsvue/make-bases.py "Scripture (NRSVUE)"
 
 Greek Esther and the Prayer of Azariah must already be in "19 - Esther" and "34 - Daniel".
-Links to a Base need the extension: [[Job.base|Job]].
+Each Base is a cards view showing one card per chapter. Links to a Base need the extension:
+[[✱ Job.base|Job]].
 """
 import os, re, sys
 
@@ -25,16 +26,16 @@ properties:
   note.Aliases:
     displayName: Reference
 views:
-  - type: table
+  - type: cards
     name: Chapters
     order:
-      - formula.chapter
-      - file.name
       - Aliases
     sort:
       - property: formula.chapter
         direction: ASC
+    cardSize: 130
 """
+PREFIX = "\u2731 "  # bases are named "✱ Job.base" so they sort above the chapter notes
 SPECIAL = {"Greek Esther": "Est-Gk", "Prayer of Azariah": "Dn-PrAz"}
 CHAPTER = re.compile(r"-\d+\.md$")
 
@@ -52,7 +53,7 @@ for folder in sorted(d for d in os.listdir(root) if " - " in d):
             if len(prefixes) != 1:
                 sys.exit(f"cannot work out the chapter prefix for {folder}: {sorted(prefixes)}")
             prefix = prefixes.pop()
-        with open(os.path.join(path, name + ".base"), "w", encoding="utf-8", newline="\n") as fh:
+        with open(os.path.join(path, PREFIX + name + ".base"), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(TEMPLATE.format(root=os.path.basename(root), folder=folder, prefix=prefix))
         os.remove(os.path.join(path, name + ".md"))
         made += 1
