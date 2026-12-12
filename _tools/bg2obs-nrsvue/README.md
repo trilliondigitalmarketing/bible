@@ -26,6 +26,6 @@ Optional: `START=0 END=6` (0-based book indexes) fetches a slice; `NO_CLEANUP=1`
 
 - `bg2md.rb`: accepts Bible Gateway's current verse/chapter markup (`versenum opening`, `mid-paragraph`, `<p> <span id=`), keeps table verses (Joshua 12), psalm superscriptions, translation notes ("The Long Ending of Mark") and the Psalter's book headings, and renders the divine name as LORD/GOD.
 - `bg2obs-nrsvue.sh`: 73-book loop fix, retries, resume, NRSVUE name mapping (Acts; Baruch 6 = Letter of Jeremiah; Daniel 13 = Susanna; Daniel 14 = Bel and the Dragon), the `EXTRAS=1` mode, heading-end markers, and a narrower chapter-header cleanup that no longer deletes the Sirach prologue.
-- `fix-nrsvue.py`: strips site-chrome headings, converts leftover verse tags, escapes the translation's own `[[ ]]` brackets, puts headings on their own line, and wraps the second half of a verse that a section heading splits (e.g. Genesis 2:4b) in a `[!quote]` callout titled with its reference.
+- `fix-nrsvue.py`: strips site-chrome headings, converts leftover verse tags, escapes the translation's own `[[ ]]` brackets, puts headings on their own line, and wraps the second half of a verse that a section heading splits (e.g. Genesis 2:4b) in a `[!quote]` callout titled with its reference, and finally removes each chapter note's H1 title and navigation lines so the notes add no links of their own to the graph.
 
 The NRSVue text is copyrighted by the National Council of Churches. Keep `Scripture (NRSVUE)` out of public repos.
