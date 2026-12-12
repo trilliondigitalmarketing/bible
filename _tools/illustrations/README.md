@@ -22,3 +22,7 @@ python3 _tools/illustrations/embed-illustrations.py "Scripture (NRSVUE)"
 `NNNN Book C.V - Title (Artist).jpg`, for example `0010 Genesis 1.3 - The Creation of Light (Doré).jpg`. `NNNN` is the image's place on a single timeline of events (also stored as `timeline` in the manifest): the Old Testament in historical order, with the prophets, Job, Tobit, Esther and the Maccabees slotted into the period they belong to, then one harmonised life of Christ so that the same event from different Gospels sits together (the Tissot series keeps its own order between the events it shares with the other images), then Acts and Revelation. The gallery Base (`Scripture (NRSVUE)/Gallery.base`) sorts by that number and reads the reference, title and artist out of the file name, so keep the pattern when adding images. Numbers step by 10, so a new image can take a number in between without renaming the rest.
 
 Images are resized to 1400 px on the long side.
+
+## Colorization
+
+The 237 black-and-white images (the 236 Doré engravings and Dürer's woodcut) were colorized by machine with DDColor (`ddcolor_modelscope` weights), so their colours are a model's guess, not the artist's. The original black-and-white files are kept at the git tag `bw-originals`.
