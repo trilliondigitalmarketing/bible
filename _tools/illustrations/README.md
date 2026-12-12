@@ -18,6 +18,6 @@ python3 _tools/illustrations/embed-illustrations.py "Scripture (NRSVUE)"
 
 ## Naming
 
-`NN Book C.V - Title (Artist).jpg`, for example `01 Genesis 1.3 - The Creation of Light (Doré).jpg`. The gallery Base (`Scripture (NRSVUE)/✱ Illustrations.base`) reads the reference, title and artist out of the file name, so keep the pattern when adding images.
+`NNN Book C.V - Title (Artist).jpg`, for example `001 Genesis 1.3 - The Creation of Light (Doré).jpg`. `NNN` is the image's place on a single timeline of events (also stored as `timeline` in the manifest): the Old Testament in historical order, with the prophets, Job, Tobit, Esther and the Maccabees slotted into the period they belong to, then one harmonised life of Christ so that the same event from different Gospels sits together, then Acts and Revelation. The gallery Base (`Scripture (NRSVUE)/✱ Illustrations.base`) sorts by that number and reads the reference, title and artist out of the file name, so keep the pattern when adding images.
 
 Images are resized to 1400 px on the long side.
