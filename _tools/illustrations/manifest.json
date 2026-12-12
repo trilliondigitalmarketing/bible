@@ -686,7 +686,14 @@
   "abbr": "Ex",
   "book": "Exodus",
   "chapter": 32,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Dt",
+    "chapter": 9,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "0540 Exodus 34.29 - Moses with the Ten Commandments (Rembrandt).jpg",
@@ -712,7 +719,14 @@
   "abbr": "Nm",
   "book": "Numbers",
   "chapter": 13,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Dt",
+    "chapter": 1,
+    "verse": 25
+   }
+  ]
  },
  {
   "file": "0560 Numbers 16.32 - The Death of Korah Dathan and Abiram (Doré).jpg",
@@ -1258,7 +1272,14 @@
   "abbr": "1 Sm",
   "book": "1 Samuel",
   "chapter": 31,
-  "verse": 4
+  "verse": 4,
+  "parallels": [
+   {
+    "abbr": "1 Chr",
+    "chapter": 10,
+    "verse": 4
+   }
+  ]
  },
  {
   "file": "0980 1 Samuel 31.12 - Jabesh-Gileadites Recover the Bodies of Saul and His Sons (Doré).jpg",
@@ -1271,7 +1292,14 @@
   "abbr": "1 Sm",
   "book": "1 Samuel",
   "chapter": 31,
-  "verse": 12
+  "verse": 12,
+  "parallels": [
+   {
+    "abbr": "1 Chr",
+    "chapter": 10,
+    "verse": 12
+   }
+  ]
  },
  {
   "file": "0990 2 Samuel 2.16 - Combat between Soldiers of Ish-bosheth and David (Doré).jpg",
@@ -1362,7 +1390,14 @@
   "abbr": "1 Chr",
   "book": "1 Chronicles",
   "chapter": 21,
-  "verse": 15
+  "verse": 15,
+  "parallels": [
+   {
+    "abbr": "2 Sm",
+    "chapter": 24,
+    "verse": 16
+   }
+  ]
  },
  {
   "file": "1060 1 Kings 3.25 - The Judgment of Solomon (Poussin).jpg",
@@ -1401,7 +1436,14 @@
   "abbr": "1 Kgs",
   "book": "1 Kings",
   "chapter": 5,
-  "verse": 6
+  "verse": 6,
+  "parallels": [
+   {
+    "abbr": "2 Chr",
+    "chapter": 2,
+    "verse": 8
+   }
+  ]
  },
  {
   "file": "1090 1 Kings 10.2 - Solomon Receives the Queen of Sheba (Doré).jpg",
@@ -1414,7 +1456,14 @@
   "abbr": "1 Kgs",
   "book": "1 Kings",
   "chapter": 10,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "2 Chr",
+    "chapter": 9,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "1100 1 Kings 4.32 - King Solomon in Old Age (Doré).jpg",
@@ -1505,7 +1554,14 @@
   "abbr": "1 Kgs",
   "book": "1 Kings",
   "chapter": 22,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "2 Chr",
+    "chapter": 18,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "1170 2 Chronicles 20.24 - The Ammonite and Moabite Armies Are Destroyed (Doré).jpg",
@@ -1609,7 +1665,14 @@
   "abbr": "2 Kgs",
   "book": "2 Kings",
   "chapter": 11,
-  "verse": 16
+  "verse": 16,
+  "parallels": [
+   {
+    "abbr": "2 Chr",
+    "chapter": 23,
+    "verse": 15
+   }
+  ]
  },
  {
   "file": "1250 Jonah 2.10 - Jonah Is Spewed Forth by the Whale (Doré).jpg",
@@ -1765,7 +1828,19 @@
   "abbr": "2 Kgs",
   "book": "2 Kings",
   "chapter": 19,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "2 Chr",
+    "chapter": 32,
+    "verse": 21
+   },
+   {
+    "abbr": "Is",
+    "chapter": 37,
+    "verse": 36
+   }
+  ]
  },
  {
   "file": "1370 Judith 13.8 - Judith and Holofernes (Doré).jpg",
@@ -1921,7 +1996,19 @@
   "abbr": "2 Kgs",
   "book": "2 Kings",
   "chapter": 25,
-  "verse": 7
+  "verse": 7,
+  "parallels": [
+   {
+    "abbr": "Jer",
+    "chapter": 39,
+    "verse": 6
+   },
+   {
+    "abbr": "Jer",
+    "chapter": 52,
+    "verse": 10
+   }
+  ]
  },
  {
   "file": "1490 Jeremiah 9.1 - Jeremiah Lamenting the Destruction of Jerusalem (Rembrandt).jpg",
@@ -2896,7 +2983,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 4
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 3
+   }
+  ]
  },
  {
   "file": "2240 Matthew 3.3 - The Voice in the Desert (Tissot).jpg",
@@ -2909,7 +3008,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 3
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 4
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 1,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "2250 Matthew 3.10 - The Axe in the Trunk of the Tree (Tissot).jpg",
@@ -2922,7 +3038,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 10
+  "verse": 10,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "2260 Matthew 3.12 - He Who Winnows His Wheat (Tissot).jpg",
@@ -2935,7 +3058,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 12
+  "verse": 12,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "2270 Matthew 3.7 - Saint John the Baptist and the Pharisees (Tissot).jpg",
@@ -2948,7 +3078,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 7
+  "verse": 7,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 7
+   }
+  ]
  },
  {
   "file": "2280 John 1.29 - Saint John the Baptist Sees Jesus from Afar (Tissot).jpg",
@@ -2974,7 +3111,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 16
+  "verse": 16,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 10
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 21
+   }
+  ]
  },
  {
   "file": "2300 Matthew 3.17 - The Baptism of Christ (Verrocchio).jpg",
@@ -2987,7 +3136,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 17
+  "verse": 17,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 11
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 22
+   }
+  ]
  },
  {
   "file": "2310 Mark 1.10 - The Baptism of Christ (Piero).jpg",
@@ -3000,7 +3161,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 10
+  "verse": 10,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 3,
+    "verse": 16
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 22
+   }
+  ]
  },
  {
   "file": "2320 Matthew 3.16 - The Baptism of Jesus (Tissot).jpg",
@@ -3013,7 +3186,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 3,
-  "verse": 16
+  "verse": 16,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 10
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 3,
+    "verse": 21
+   }
+  ]
  },
  {
   "file": "2330 Matthew 4.8 - The Temptation of Jesus (Doré).jpg",
@@ -3026,7 +3211,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 8
+  "verse": 8,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 5
+   }
+  ]
  },
  {
   "file": "2340 Matthew 4.10 - The Temptation on the Mount (Duccio).jpg",
@@ -3039,7 +3231,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 10
+  "verse": 10,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 8
+   }
+  ]
  },
  {
   "file": "2350 Matthew 4.8 - Jesus Transported by a Spirit onto a High Mountain (Tissot).jpg",
@@ -3052,7 +3251,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 8
+  "verse": 8,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 5
+   }
+  ]
  },
  {
   "file": "2360 Matthew 4.3 - Jesus Tempted in the Wilderness (Tissot).jpg",
@@ -3065,7 +3271,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 3
+   }
+  ]
  },
  {
   "file": "2370 Matthew 4.5 - Jesus Carried up to a Pinnacle of the Temple (Tissot).jpg",
@@ -3078,7 +3291,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 5
+  "verse": 5,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "2380 Matthew 4.11 - Jesus Ministered to by Angels (Tissot).jpg",
@@ -3091,7 +3311,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 11
+  "verse": 11,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 13
+   }
+  ]
  },
  {
   "file": "2390 John 1.37 - The Calling of Saint John and Saint Andrew (Tissot).jpg",
@@ -3117,7 +3344,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 18
+  "verse": 18,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 16
+   }
+  ]
  },
  {
   "file": "2410 Matthew 4.21 - The Calling of Saint James and Saint John (Tissot).jpg",
@@ -3130,7 +3364,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 21
+  "verse": 21,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 19
+   }
+  ]
  },
  {
   "file": "2420 John 1.48 - Nathaniel Under the Fig Tree (Tissot).jpg",
@@ -3286,7 +3527,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 4,
-  "verse": 16
+  "verse": 16,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 13,
+    "verse": 54
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "2540 Luke 4.17 - Jesus Unrolls the Book in the Synagogue (Tissot).jpg",
@@ -3351,7 +3604,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "2590 Mark 1.31 - The Healing of Peter's Mother-in-law (Tissot).jpg",
@@ -3364,7 +3624,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 31
+  "verse": 31,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 15
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 39
+   }
+  ]
  },
  {
   "file": "2600 Mark 1.33 - All the City Was Gathered at His Door (Tissot).jpg",
@@ -3377,7 +3649,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 33
+  "verse": 33,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 16
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 40
+   }
+  ]
  },
  {
   "file": "2610 Luke 12.19 - The Man Who Hoards (Tissot).jpg",
@@ -3403,7 +3687,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 42
+   }
+  ]
  },
  {
   "file": "2630 Mark 1.39 - Jesus Teaches in the Synagogues (Tissot).jpg",
@@ -3416,7 +3707,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 1,
-  "verse": 39
+  "verse": 39,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 4,
+    "verse": 23
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 44
+   }
+  ]
  },
  {
   "file": "2640 Luke 13.7 - The Vine Dresser and the Fig Tree (Tissot).jpg",
@@ -3546,7 +3849,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 4,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 39
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 4,
+    "verse": 44
+   }
+  ]
  },
  {
   "file": "2740 Matthew 4.24 - Jesus Healing the Sick (Doré).jpg",
@@ -3572,7 +3887,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 9,
-  "verse": 9
+  "verse": 9,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 2,
+    "verse": 14
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 5,
+    "verse": 27
+   }
+  ]
  },
  {
   "file": "2760 Matthew 9.9 - The Calling of Saint Matthew (Tissot).jpg",
@@ -3585,7 +3912,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 9,
-  "verse": 9
+  "verse": 9,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 2,
+    "verse": 14
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 5,
+    "verse": 27
+   }
+  ]
  },
  {
   "file": "2770 Luke 15.8 - The Lost Drachma (Tissot).jpg",
@@ -3611,7 +3950,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 9,
-  "verse": 10
+  "verse": 10,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 2,
+    "verse": 15
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 5,
+    "verse": 29
+   }
+  ]
  },
  {
   "file": "2790 Matthew 12.13 - The Man with the Withered Hand (Tissot).jpg",
@@ -3624,7 +3975,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 12,
-  "verse": 13
+  "verse": 13,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 3,
+    "verse": 5
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 10
+   }
+  ]
  },
  {
   "file": "2800 Matthew 13.25 - The Enemy Who Sows (Tissot).jpg",
@@ -3650,7 +4013,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 3,
-  "verse": 6
+  "verse": 6,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 12,
+    "verse": 14
+   }
+  ]
  },
  {
   "file": "2820 Mark 3.14 - Ordaining of the Twelve Apostles (Tissot).jpg",
@@ -3663,7 +4033,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 3,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 10,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 13
+   }
+  ]
  },
  {
   "file": "2830 Matthew 24.41 - The Two Women at the Mill (Tissot).jpg",
@@ -3676,7 +4058,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 24,
-  "verse": 41
+  "verse": 41,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 17,
+    "verse": 35
+   }
+  ]
  },
  {
   "file": "2840 Matthew 10.12 - On Entering the House, Salute It (Tissot).jpg",
@@ -3702,7 +4091,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 12,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 2,
+    "verse": 23
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "2860 Mark 2.23 - The Disciples Eat Wheat on the Sabbath (Tissot).jpg",
@@ -3715,7 +4116,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 2,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 12,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "2870 Matthew 5.1 - The Sermon on the Mount (Doré).jpg",
@@ -3806,7 +4219,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 4,
-  "verse": 38
+  "verse": 38,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "2940 Mark 4.39 - Jesus Stills the Storm (Doré).jpg",
@@ -3819,7 +4244,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 4,
-  "verse": 39
+  "verse": 39,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 26
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 24
+   }
+  ]
  },
  {
   "file": "2950 Mark 4.38 - Jesus Sleeping During the Tempest (Tissot).jpg",
@@ -3832,7 +4269,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 4,
-  "verse": 38
+  "verse": 38,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "2960 Mark 4.39 - Jesus Stilling the Tempest (Tissot).jpg",
@@ -3845,7 +4294,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 4,
-  "verse": 39
+  "verse": 39,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 26
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 24
+   }
+  ]
  },
  {
   "file": "2970 Mark 6.56 - In the Villages the Sick Were Presented to Him (Tissot).jpg",
@@ -3858,7 +4319,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 6,
-  "verse": 56
+  "verse": 56,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 14,
+    "verse": 36
+   }
+  ]
  },
  {
   "file": "2980 Mark 5.9 - My Name is Legion (Tissot).jpg",
@@ -3871,7 +4339,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 5,
-  "verse": 9
+  "verse": 9,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 30
+   }
+  ]
  },
  {
   "file": "2990 Matthew 8.28 - The Two Men Possessed with Devils (Tissot).jpg",
@@ -3910,7 +4385,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 5,
-  "verse": 13
+  "verse": 13,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 8,
+    "verse": 32
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "3020 Luke 8.54 - The Raising of the Daughter of Jairus (Doré).jpg",
@@ -3923,7 +4410,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 8,
-  "verse": 54
+  "verse": 54,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 9,
+    "verse": 25
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 5,
+    "verse": 41
+   }
+  ]
  },
  {
   "file": "3030 Mark 5.41 - The Daughter of Jairus (Tissot).jpg",
@@ -3936,7 +4435,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 5,
-  "verse": 41
+  "verse": 41,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 9,
+    "verse": 25
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 54
+   }
+  ]
  },
  {
   "file": "3040 Matthew 13.1 - Jesus Sits by the Seashore and Preaches (Tissot).jpg",
@@ -3949,7 +4460,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 13,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 4,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "3050 Matthew 12.22 - The Blind and Mute Man Possessed by Devils (Tissot).jpg",
@@ -3975,7 +4493,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 5,
-  "verse": 27
+  "verse": 27,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 9,
+    "verse": 20
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 44
+   }
+  ]
  },
  {
   "file": "3070 Matthew 8.8 - Lord, I Am Not Worthy (Tissot).jpg",
@@ -3988,7 +4518,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 8,
-  "verse": 8
+  "verse": 8,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 7,
+    "verse": 6
+   }
+  ]
  },
  {
   "file": "3080 Luke 4.35 - Jesus Chases a Possessed Man from the Synagogue (Tissot).jpg",
@@ -4001,7 +4538,14 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 4,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 1,
+    "verse": 26
+   }
+  ]
  },
  {
   "file": "3090 Luke 7.14 - The Resurrection of the Widow's Son at Nain (Tissot).jpg",
@@ -4027,7 +4571,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 15,
-  "verse": 25
+  "verse": 25,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 7,
+    "verse": 25
+   }
+  ]
  },
  {
   "file": "3110 Matthew 14.35 - The Sick Awaiting the Passage of Jesus (Tissot).jpg",
@@ -4040,7 +4591,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 14,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 55
+   }
+  ]
  },
  {
   "file": "3120 Matthew 13.3 - The Sower (Tissot).jpg",
@@ -4053,7 +4611,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 13,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 4,
+    "verse": 3
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 8,
+    "verse": 5
+   }
+  ]
  },
  {
   "file": "3130 Luke 7.36 - The Meal in the House of the Pharisee (Tissot).jpg",
@@ -4092,7 +4662,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 2,
-  "verse": 4
+  "verse": 4,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 5,
+    "verse": 19
+   }
+  ]
  },
  {
   "file": "3160 Mark 6.5 - He Did No Miracles But He Healed Them (Tissot).jpg",
@@ -4105,7 +4682,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 6,
-  "verse": 5
+  "verse": 5,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 13,
+    "verse": 58
+   }
+  ]
  },
  {
   "file": "3170 Matthew 9.28 - The Blind of Capernaum (Tissot).jpg",
@@ -4131,7 +4715,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 10,
-  "verse": 5
+  "verse": 5,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 7
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "3190 Mark 6.22 - The Daughter of Herodias Dancing (Tissot).jpg",
@@ -4144,7 +4740,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 6,
-  "verse": 22
+  "verse": 22,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 14,
+    "verse": 6
+   }
+  ]
  },
  {
   "file": "3200 Mark 6.28 - The Head of Saint John the Baptist on a Charger (Tissot).jpg",
@@ -4157,7 +4760,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 6,
-  "verse": 28
+  "verse": 28,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 14,
+    "verse": 11
+   }
+  ]
  },
  {
   "file": "3210 Matthew 9.32 - Jesus Heals a Mute Man (Doré).jpg",
@@ -4196,7 +4806,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 14,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 41
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 16
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 6,
+    "verse": 11
+   }
+  ]
  },
  {
   "file": "3240 John 6.11 - The Miracle of the Loaves and Fishes (Tissot).jpg",
@@ -4209,7 +4836,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 6,
-  "verse": 11
+  "verse": 11,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 14,
+    "verse": 19
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 41
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 16
+   }
+  ]
  },
  {
   "file": "3250 John 6.15 - The People Seek Jesus to Make Him King (Tissot).jpg",
@@ -4235,7 +4879,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 14,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 46
+   }
+  ]
  },
  {
   "file": "3270 Matthew 14.25 - Jesus Walks on the Sea (Doré).jpg",
@@ -4248,7 +4899,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 14,
-  "verse": 25
+  "verse": 25,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 48
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 6,
+    "verse": 19
+   }
+  ]
  },
  {
   "file": "3280 John 6.19 - Jesus Walks on the Sea (Tissot).jpg",
@@ -4261,7 +4924,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 6,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 14,
+    "verse": 25
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 6,
+    "verse": 48
+   }
+  ]
  },
  {
   "file": "3290 Matthew 21.38 - The Son of the Vineyard (Tissot).jpg",
@@ -4274,7 +4949,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 38
+  "verse": 38,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 7
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 20,
+    "verse": 14
+   }
+  ]
  },
  {
   "file": "3300 Matthew 14.29 - Saint Peter Walks on the Sea (Tissot).jpg",
@@ -4313,7 +5000,14 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 11,
-  "verse": 42
+  "verse": 42,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 23,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "3330 Matthew 16.1 - The Pharisees and the Saduccees Come to Tempt Jesus (Tissot).jpg",
@@ -4326,7 +5020,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 16,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 8,
+    "verse": 11
+   }
+  ]
  },
  {
   "file": "3340 Luke 13.12 - The Woman with an Infirmity of Eighteen Years (Tissot).jpg",
@@ -4352,7 +5053,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 15,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 39
+   }
+  ]
  },
  {
   "file": "3360 Matthew 15.14 - The Blind in the Ditch (Tissot).jpg",
@@ -4365,7 +5073,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 15,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 6,
+    "verse": 39
+   }
+  ]
  },
  {
   "file": "3370 Matthew 17.2 - The Transfiguration (Doré).jpg",
@@ -4378,7 +5093,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 17,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 9,
+    "verse": 2
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 29
+   }
+  ]
  },
  {
   "file": "3380 Mark 9.2 - The Transfiguration (Raphael).jpg",
@@ -4391,7 +5118,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 9,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 17,
+    "verse": 2
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 29
+   }
+  ]
  },
  {
   "file": "3390 Luke 9.29 - The Transfiguration (Tissot).jpg",
@@ -4404,7 +5143,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 9,
-  "verse": 29
+  "verse": 29,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 17,
+    "verse": 2
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 9,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "3400 Mark 6.7 - He Sent them out Two by Two (Tissot).jpg",
@@ -4417,7 +5168,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 6,
-  "verse": 7
+  "verse": 7,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 10,
+    "verse": 5
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "3410 Matthew 16.18 - The Primacy of Saint Peter (Tissot).jpg",
@@ -4456,7 +5219,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 18,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 9,
+    "verse": 36
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 47
+   }
+  ]
  },
  {
   "file": "3440 Luke 8.3 - The Holy Women (Tissot).jpg",
@@ -4495,7 +5270,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 16,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 8,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "3470 Luke 10.25 - The Scribe Stood to Tempt Jesus (Tissot).jpg",
@@ -4534,7 +5316,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 23,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 11,
+    "verse": 51
+   }
+  ]
  },
  {
   "file": "3500 Matthew 19.22 - The Rich Young Man Went Away Sorrowful (Tissot).jpg",
@@ -4547,7 +5336,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 19,
-  "verse": 22
+  "verse": 22,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 10,
+    "verse": 22
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 18,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "3510 Luke 11.27 - A Woman Cries Out in a Crowd (Tissot).jpg",
@@ -4638,7 +5439,14 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 11,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 6,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "3580 John 7.30 - But No Man Laid Hands Upon Him (Tissot).jpg",
@@ -4664,7 +5472,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 17,
-  "verse": 18
+  "verse": 18,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 9,
+    "verse": 25
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 42
+   }
+  ]
  },
  {
   "file": "3600 Mark 9.20 - The Possessed Boy at the Foot of Mount Tabor (Tissot).jpg",
@@ -4677,7 +5497,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 9,
-  "verse": 20
+  "verse": 20,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 17,
+    "verse": 14
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 9,
+    "verse": 42
+   }
+  ]
  },
  {
   "file": "3610 John 8.11 - Jesus and the Woman Taken in Adultery (Doré).jpg",
@@ -5054,7 +5886,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 10,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 19,
+    "verse": 14
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 18,
+    "verse": 16
+   }
+  ]
  },
  {
   "file": "3900 Mark 10.14 - Suffer the Little Children to Come unto Me (Tissot).jpg",
@@ -5067,7 +5911,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 10,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 19,
+    "verse": 14
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 18,
+    "verse": 16
+   }
+  ]
  },
  {
   "file": "3910 Luke 19.4 - Zacchaeus in the Sycamore Awaiting the Passage of Jesus (Tissot).jpg",
@@ -5106,7 +5962,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 11,
+    "verse": 2
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 19,
+    "verse": 30
+   }
+  ]
  },
  {
   "file": "3940 John 11.43 - The Raising of Lazarus (Doré).jpg",
@@ -5158,7 +6026,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 8
+  "verse": 8,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 11,
+    "verse": 8
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 19,
+    "verse": 36
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 12,
+    "verse": 13
+   }
+  ]
  },
  {
   "file": "3980 Luke 19.37 - The Procession on the Mount of Olives (Tissot).jpg",
@@ -5236,7 +6121,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 11,
+    "verse": 14
+   }
+  ]
  },
  {
   "file": "4040 Mark 11.15 - Jesus Drives the Merchants from the Temple (Doré).jpg",
@@ -5249,7 +6141,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 11,
-  "verse": 15
+  "verse": 15,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 21,
+    "verse": 12
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 19,
+    "verse": 45
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 2,
+    "verse": 15
+   }
+  ]
  },
  {
   "file": "4050 Matthew 21.12 - The Merchants Chased from the Temple (Tissot).jpg",
@@ -5262,7 +6171,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 12
+  "verse": 12,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 11,
+    "verse": 15
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 19,
+    "verse": 45
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 2,
+    "verse": 15
+   }
+  ]
  },
  {
   "file": "4060 Mark 11.16 - Jesus Forbids the Carrying of Loads in the Forecourt of the Temple (Tissot).jpg",
@@ -5301,7 +6227,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 11,
-  "verse": 11
+  "verse": 11,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 21,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4090 John 12.21 - The Gentiles Ask to See Jesus (Tissot).jpg",
@@ -5340,7 +6273,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 11,
+    "verse": 28
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 20,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "4120 Matthew 21.42 - The Corner Stone (Tissot).jpg",
@@ -5353,7 +6298,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 21,
-  "verse": 42
+  "verse": 42,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 10
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 20,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4130 Matthew 22.21 - The Tribute Money (Doré).jpg",
@@ -5366,7 +6323,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 22,
-  "verse": 21
+  "verse": 21,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 17
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 20,
+    "verse": 25
+   }
+  ]
  },
  {
   "file": "4140 Matthew 22.19 - The Tribute Money (Tissot).jpg",
@@ -5379,7 +6348,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 22,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 15
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 20,
+    "verse": 24
+   }
+  ]
  },
  {
   "file": "4150 Matthew 22.35 - The Pharisees Question Jesus (Tissot).jpg",
@@ -5392,7 +6373,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 22,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 28
+   }
+  ]
  },
  {
   "file": "4160 Matthew 23.13 - Woe unto You, Scribes and Pharisees (Tissot).jpg",
@@ -5405,7 +6393,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 23,
-  "verse": 13
+  "verse": 13,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 11,
+    "verse": 52
+   }
+  ]
  },
  {
   "file": "4170 Matthew 23.37 - Jerusalem Jerusalem (Tissot).jpg",
@@ -5418,7 +6413,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 23,
-  "verse": 37
+  "verse": 37,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 13,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "4180 Mark 12.42 - The Widows Mite (Doré).jpg",
@@ -5431,7 +6433,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 12,
-  "verse": 42
+  "verse": 42,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 21,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "4190 Luke 21.2 - The Widow's Mite (Tissot).jpg",
@@ -5444,7 +6453,14 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 21,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 12,
+    "verse": 42
+   }
+  ]
  },
  {
   "file": "4200 Mark 13.1 - The Disciples Admire the Buildings of the Temple (Tissot).jpg",
@@ -5457,7 +6473,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 13,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 24,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 21,
+    "verse": 5
+   }
+  ]
  },
  {
   "file": "4210 Matthew 24.2 - The Prophecy of the Destruction of the Temple (Tissot).jpg",
@@ -5470,7 +6498,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 24,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 13,
+    "verse": 2
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 21,
+    "verse": 6
+   }
+  ]
  },
  {
   "file": "4220 John 12.3 - The Ointment of the Magdalene (Tissot).jpg",
@@ -5496,7 +6536,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "4240 Matthew 26.14 - Judas Goes to Find the Jews (Tissot).jpg",
@@ -5509,7 +6561,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 10
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 4
+   }
+  ]
  },
  {
   "file": "4250 Luke 21.37 - Christ Retreats to the Mountain at Night (Tissot).jpg",
@@ -5535,7 +6599,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 13
+  "verse": 13,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 10
+   }
+  ]
  },
  {
   "file": "4270 Luke 22.14 - The Last Supper (Tissot).jpg",
@@ -5548,7 +6619,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 20
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4280 Matthew 26.23 - The Last Supper Judas Dipping his Hand in the Dish (Tissot).jpg",
@@ -5561,7 +6644,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 20
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 13,
+    "verse": 26
+   }
+  ]
  },
  {
   "file": "4290 John 13.5 - The Washing of the Feet (Tissot).jpg",
@@ -5587,7 +6682,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 26
+  "verse": 26,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 22
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 19
+   },
+   {
+    "abbr": "1 Cor",
+    "chapter": 11,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "4310 John 13.21 - The Last Supper (Leonardo).jpg",
@@ -5600,7 +6712,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 13,
-  "verse": 21
+  "verse": 21,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 21
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 18
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 21
+   }
+  ]
  },
  {
   "file": "4320 Luke 22.19 - The Last Supper (Tintoretto).jpg",
@@ -5613,7 +6742,24 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 26
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 22
+   },
+   {
+    "abbr": "1 Cor",
+    "chapter": 11,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "4330 Mark 14.22 - The Communion of the Apostles (Tissot).jpg",
@@ -5626,7 +6772,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 22
+  "verse": 22,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 26
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 19
+   },
+   {
+    "abbr": "1 Cor",
+    "chapter": 11,
+    "verse": 23
+   }
+  ]
  },
  {
   "file": "4340 John 13.30 - Judas Leaves the Cenacle (Tissot).jpg",
@@ -5678,7 +6841,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 33
+  "verse": 33,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 29
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 33
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 13,
+    "verse": 37
+   }
+  ]
  },
  {
   "file": "4380 Matthew 26.38 - My Soul is Sorrowful unto Death (Tissot).jpg",
@@ -5691,7 +6871,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 38
+  "verse": 38,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "4390 Luke 22.43 - The Grotto of the Agony (Tissot).jpg",
@@ -5717,7 +6904,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 39
+  "verse": 39,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 35
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 41
+   }
+  ]
  },
  {
   "file": "4410 Luke 22.41 - Christ in the Garden (Doré).jpg",
@@ -5730,7 +6929,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 41
+  "verse": 41,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 39
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 35
+   }
+  ]
  },
  {
   "file": "4420 Mark 14.35 - The Agony in the Garden (Mantegna).jpg",
@@ -5743,7 +6954,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 35
+  "verse": 35,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 39
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 41
+   }
+  ]
  },
  {
   "file": "4430 Matthew 26.40 - You Could Not Watch One Hour With Me (Tissot).jpg",
@@ -5756,7 +6979,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 40
+  "verse": 40,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 37
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 45
+   }
+  ]
  },
  {
   "file": "4440 John 18.3 - The Procession of Judas (Tissot).jpg",
@@ -5769,7 +7004,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 18,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 47
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 43
+   }
+  ]
  },
  {
   "file": "4450 Matthew 26.49 - The Judas Kiss (Doré).jpg",
@@ -5782,7 +7029,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 49
+  "verse": 49,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 45
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 47
+   }
+  ]
  },
  {
   "file": "4460 Mark 14.45 - The Kiss of Judas (Giotto).jpg",
@@ -5795,7 +7054,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 45
+  "verse": 45,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 49
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 47
+   }
+  ]
  },
  {
   "file": "4470 Mark 14.46 - The Taking of Christ (Caravaggio).jpg",
@@ -5808,7 +7079,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 46
+  "verse": 46,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 50
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 54
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 12
+   }
+  ]
  },
  {
   "file": "4480 Luke 22.47 - The Kiss of Judas (Tissot).jpg",
@@ -5821,7 +7109,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 47
+  "verse": 47,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 49
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 45
+   }
+  ]
  },
  {
   "file": "4490 John 18.6 - The Guards Falling Backwards (Tissot).jpg",
@@ -5847,7 +7147,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 18,
-  "verse": 10
+  "verse": 10,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 51
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 47
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 50
+   }
+  ]
  },
  {
   "file": "4510 Luke 22.51 - The Healing of Malchus (Tissot).jpg",
@@ -5886,7 +7203,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 50
+  "verse": 50,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 56
+   }
+  ]
  },
  {
   "file": "4540 John 18.15 - Saint Peter and Saint John Follow from Afar (Tissot).jpg",
@@ -5925,7 +7249,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 14,
-  "verse": 56
+  "verse": 56,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 60
+   }
+  ]
  },
  {
   "file": "4570 John 18.17 - The First Denial of Saint Peter (Tissot).jpg",
@@ -5938,7 +7269,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 18,
-  "verse": 17
+  "verse": 17,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 70
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 68
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 57
+   }
+  ]
  },
  {
   "file": "4580 Matthew 26.71 - The Second Denial of Saint Peter (Tissot).jpg",
@@ -5951,7 +7299,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 71
+  "verse": 71,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 69
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 58
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 25
+   }
+  ]
  },
  {
   "file": "4590 Matthew 26.65 - The Torn Cloak, Jesus Condemned to Death by the Jews (Tissot).jpg",
@@ -5964,7 +7329,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 65
+  "verse": 65,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 63
+   }
+  ]
  },
  {
   "file": "4600 Luke 22.61 - The Third Denial of Peter, Jesus' Look of Reproach (Tissot).jpg",
@@ -5990,7 +7362,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 74
+  "verse": 74,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 72
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 60
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 27
+   }
+  ]
  },
  {
   "file": "4620 Matthew 26.69 - Peter Denies Jesus (Doré).jpg",
@@ -6003,7 +7392,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 69
+  "verse": 69,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 66
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 56
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4630 Luke 22.57 - The Denial of Saint Peter (Caravaggio).jpg",
@@ -6016,7 +7422,24 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 57
+  "verse": 57,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 26,
+    "verse": 70
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 68
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4640 Matthew 26.75 - The Sorrow of Saint Peter (Tissot).jpg",
@@ -6029,7 +7452,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 75
+  "verse": 75,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 72
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 62
+   }
+  ]
  },
  {
   "file": "4650 Matthew 26.67 - Maltreatments in the House of Caiaphas (Tissot).jpg",
@@ -6042,7 +7477,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 26,
-  "verse": 67
+  "verse": 67,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 14,
+    "verse": 65
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 22,
+    "verse": 63
+   }
+  ]
  },
  {
   "file": "4660 Luke 22.65 - Good Friday Morning Jesus in Prison (Tissot).jpg",
@@ -6068,7 +7515,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 22,
-  "verse": 66
+  "verse": 66,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 1
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "4680 Matthew 27.3 - Judas Returns the Money (Tissot).jpg",
@@ -6107,7 +7566,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 18,
-  "verse": 28
+  "verse": 28,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 2
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "4710 John 18.33 - Jesus Before Pilate, First Interview (Tissot).jpg",
@@ -6120,7 +7596,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 18,
-  "verse": 33
+  "verse": 33,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 11
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 2
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 3
+   }
+  ]
  },
  {
   "file": "4720 Matthew 27.19 - The Message of Pilate's Wife (Tissot).jpg",
@@ -6172,7 +7665,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 26
+  "verse": 26,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 15
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "4760 John 19.1 - The Scourging of Jesus (Doré).jpg",
@@ -6185,7 +7690,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 1
+  "verse": 1,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 26
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 15
+   }
+  ]
  },
  {
   "file": "4770 Mark 15.15 - The Flagellation of Christ (Caravaggio).jpg",
@@ -6198,7 +7715,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 15
+  "verse": 15,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 26
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "4780 Mark 15.15 - The Scourging on the Back (Tissot).jpg",
@@ -6211,7 +7740,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 15
+  "verse": 15,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 26
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "4790 John 19.2 - Christ Crowned with Thorns (Doré).jpg",
@@ -6224,7 +7765,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 29
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4800 Mark 15.17 - The Crowning with Thorns (Caravaggio).jpg",
@@ -6237,7 +7790,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 17
+  "verse": 17,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 29
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "4810 Matthew 27.29 - Christ Mocked (Doré).jpg",
@@ -6250,7 +7815,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 29
+  "verse": 29,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 17
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 2
+   }
+  ]
  },
  {
   "file": "4820 John 19.2 - The Crowning of Thorns (Tissot).jpg",
@@ -6263,7 +7840,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 29
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 17
+   }
+  ]
  },
  {
   "file": "4830 John 19.5 - Pilate Presents Christ to the People (Doré).jpg",
@@ -6328,7 +7917,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 16
+  "verse": 16,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 7
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 19
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 18,
+    "verse": 40
+   }
+  ]
  },
  {
   "file": "4880 Matthew 27.22 - Let Him Be Crucified (Tissot).jpg",
@@ -6341,7 +7947,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 22
+  "verse": 22,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 13
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 21
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 6
+   }
+  ]
  },
  {
   "file": "4890 Matthew 27.24 - Pilate Washes His Hands (Tissot).jpg",
@@ -6406,7 +8029,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 37
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 26
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 38
+   }
+  ]
  },
  {
   "file": "4940 Matthew 27.31 - They Dressed Him in His Own Garments (Tissot).jpg",
@@ -6419,7 +8059,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 31
+  "verse": 31,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 20
+   }
+  ]
  },
  {
   "file": "4950 John 19.17 - Jesus Bearing the Cross (Tissot).jpg",
@@ -6497,7 +8144,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 32
+  "verse": 32,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 21
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 26
+   }
+  ]
  },
  {
   "file": "5010 Mark 15.21 - Simon the Cyrenian and His Two Sons Alexander and Rufus (Tissot).jpg",
@@ -6562,7 +8221,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 55
+  "verse": 55,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 40
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 49
+   }
+  ]
  },
  {
   "file": "5060 Luke 23.49 - The Disciples Having Left Their Hiding Place Watch from Afar in Agony (Tissot).jpg",
@@ -6575,7 +8246,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 23,
-  "verse": 49
+  "verse": 49,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 55
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 40
+   }
+  ]
  },
  {
   "file": "5070 John 19.23 - Jesus Stripped of His Clothing (Tissot).jpg",
@@ -6601,7 +8284,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 23
+  "verse": 23,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "5090 Mark 15.24 - The First Nail (Tissot).jpg",
@@ -6640,7 +8330,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 18
+  "verse": 18,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 35
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "5120 John 19.18 - The Raising of the Cross (Doré).jpg",
@@ -6653,7 +8360,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 18
+  "verse": 18,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 35
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "5130 John 19.18 - The Raising of the Cross (Tissot).jpg",
@@ -6666,7 +8390,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 18
+  "verse": 18,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 35
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "5140 Mark 15.25 - The Five Wedges (Tissot).jpg",
@@ -6705,7 +8446,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 24
+  "verse": 24,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 35
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 24
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "5170 Matthew 27.36 - The Four Guards Sat Down and Watched Him (Tissot).jpg",
@@ -6770,7 +8528,14 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 46
+  "verse": 46,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 34
+   }
+  ]
  },
  {
   "file": "5220 John 19.28 - I Thirst The Vinegar Given to Jesus (Tissot).jpg",
@@ -6783,7 +8548,19 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 28
+  "verse": 28,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 48
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 36
+   }
+  ]
  },
  {
   "file": "5230 John 19.30 - It Is Finished (Tissot).jpg",
@@ -6796,7 +8573,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 30
+  "verse": 30,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 50
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 37
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 46
+   }
+  ]
  },
  {
   "file": "5240 Luke 23.44 - Darkness at the Crucifixion (Doré).jpg",
@@ -6809,7 +8603,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 23,
-  "verse": 44
+  "verse": 44,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 45
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 33
+   }
+  ]
  },
  {
   "file": "5250 John 19.30 - Christ Crucified (Velazquez).jpg",
@@ -6822,7 +8628,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 30
+  "verse": 30,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 50
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 37
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 46
+   }
+  ]
  },
  {
   "file": "5260 Mark 15.37 - The Crucifixion Isenheim Altarpiece (Grunewald).jpg",
@@ -6835,7 +8658,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 37
+  "verse": 37,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 50
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 46
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 30
+   }
+  ]
  },
  {
   "file": "5270 Matthew 27.50 - The Death of Christ (Doré).jpg",
@@ -6848,7 +8688,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 50
+  "verse": 50,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 37
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 46
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 30
+   }
+  ]
  },
  {
   "file": "5280 Luke 23.46 - The Death of Jesus (Tissot).jpg",
@@ -6861,7 +8718,24 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 23,
-  "verse": 46
+  "verse": 46,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 50
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 37
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 30
+   }
+  ]
  },
  {
   "file": "5290 Luke 23.48 - The Crowd Left Calvary While Beating Their Breasts (Tissot).jpg",
@@ -6900,7 +8774,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 39
+  "verse": 39,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 54
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 47
+   }
+  ]
  },
  {
   "file": "5320 Matthew 27.52 - The Dead Appear in the Temple (Tissot).jpg",
@@ -6965,7 +8851,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 54
+  "verse": 54,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 39
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 47
+   }
+  ]
  },
  {
   "file": "5370 John 19.33 - Jesus Alone on the Cross (Tissot).jpg",
@@ -6991,7 +8889,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 43
+  "verse": 43,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 58
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 52
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 38
+   }
+  ]
  },
  {
   "file": "5390 John 19.38 - The Descent from the Cross (Doré).jpg",
@@ -7004,7 +8919,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 38
+  "verse": 38,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 59
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 46
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   }
+  ]
  },
  {
   "file": "5400 Mark 15.46 - The Descent from the Cross (Rubens).jpg",
@@ -7017,7 +8949,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 46
+  "verse": 46,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 59
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 38
+   }
+  ]
  },
  {
   "file": "5410 Luke 23.53 - The Descent from the Cross (Weyden).jpg",
@@ -7030,7 +8979,24 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 23,
-  "verse": 53
+  "verse": 53,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 59
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 46
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 38
+   }
+  ]
  },
  {
   "file": "5420 Mark 15.46 - The Descent from the Cross (Tissot).jpg",
@@ -7043,7 +9009,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 15,
-  "verse": 46
+  "verse": 46,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 59
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 38
+   }
+  ]
  },
  {
   "file": "5430 John 19.38 - The Holy Virgin Receives the Body of Jesus (Tissot).jpg",
@@ -7134,7 +9117,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 41
+  "verse": 41,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 60
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 46
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   }
+  ]
  },
  {
   "file": "5500 John 19.42 - The Entombment of Christ (Caravaggio).jpg",
@@ -7147,7 +9147,24 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 19,
-  "verse": 42
+  "verse": 42,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 27,
+    "verse": 60
+   },
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 46
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   }
+  ]
  },
  {
   "file": "5510 Matthew 27.60 - Jesus in the Sepulchre (Tissot).jpg",
@@ -7160,7 +9177,24 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 60
+  "verse": 60,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 46
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 53
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 19,
+    "verse": 42
+   }
+  ]
  },
  {
   "file": "5520 Matthew 27.61 - The Two Marys Watch the Tomb (Tissot).jpg",
@@ -7173,7 +9207,19 @@
   "abbr": "Mt",
   "book": "Matthew",
   "chapter": 27,
-  "verse": 61
+  "verse": 61,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 15,
+    "verse": 47
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 23,
+    "verse": 55
+   }
+  ]
  },
  {
   "file": "5530 Matthew 27.66 - The Watch Over the Tomb (Tissot).jpg",
@@ -7225,7 +9271,24 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 16,
-  "verse": 2
+  "verse": 2,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 28,
+    "verse": 1
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 24,
+    "verse": 1
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 20,
+    "verse": 1
+   }
+  ]
  },
  {
   "file": "5570 Mark 16.5 - The Angel and the Holy Women at the Tomb (Doré).jpg",
@@ -7238,7 +9301,14 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 16,
-  "verse": 5
+  "verse": 5,
+  "parallels": [
+   {
+    "abbr": "Mt",
+    "chapter": 28,
+    "verse": 5
+   }
+  ]
  },
  {
   "file": "5580 Matthew 28.5 - The Angel Seated on the Stone of the Tomb (Tissot).jpg",
@@ -7303,7 +9373,14 @@
   "abbr": "Jn",
   "book": "John",
   "chapter": 20,
-  "verse": 14
+  "verse": 14,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 16,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "5630 John 20.17 - Touch Me Not (Tissot).jpg",
@@ -7368,7 +9445,14 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 24,
-  "verse": 15
+  "verse": 15,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 16,
+    "verse": 12
+   }
+  ]
  },
  {
   "file": "5680 Luke 24.30 - The Supper at Emmaus (Caravaggio).jpg",
@@ -7407,7 +9491,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 24,
-  "verse": 36
+  "verse": 36,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 16,
+    "verse": 14
+   },
+   {
+    "abbr": "Jn",
+    "chapter": 20,
+    "verse": 19
+   }
+  ]
  },
  {
   "file": "5710 John 20.27 - The Incredulity of Saint Thomas (Caravaggio).jpg",
@@ -7524,7 +9620,19 @@
   "abbr": "Acts",
   "book": "Acts of the Apostles",
   "chapter": 1,
-  "verse": 9
+  "verse": 9,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 16,
+    "verse": 19
+   },
+   {
+    "abbr": "Lk",
+    "chapter": 24,
+    "verse": 51
+   }
+  ]
  },
  {
   "file": "5800 Mark 16.19 - The Ascension (Doré).jpg",
@@ -7537,7 +9645,19 @@
   "abbr": "Mk",
   "book": "Mark",
   "chapter": 16,
-  "verse": 19
+  "verse": 19,
+  "parallels": [
+   {
+    "abbr": "Lk",
+    "chapter": 24,
+    "verse": 51
+   },
+   {
+    "abbr": "Acts",
+    "chapter": 1,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "5810 Luke 24.51 - The Ascension (Tissot).jpg",
@@ -7550,7 +9670,19 @@
   "abbr": "Lk",
   "book": "Luke",
   "chapter": 24,
-  "verse": 51
+  "verse": 51,
+  "parallels": [
+   {
+    "abbr": "Mk",
+    "chapter": 16,
+    "verse": 19
+   },
+   {
+    "abbr": "Acts",
+    "chapter": 1,
+    "verse": 9
+   }
+  ]
  },
  {
   "file": "5820 Acts of the Apostles 2.3 - The Descent of the Holy Spirit (Doré).jpg",
@@ -7641,7 +9773,19 @@
   "abbr": "Acts",
   "book": "Acts of the Apostles",
   "chapter": 9,
-  "verse": 3
+  "verse": 3,
+  "parallels": [
+   {
+    "abbr": "Acts",
+    "chapter": 22,
+    "verse": 6
+   },
+   {
+    "abbr": "Acts",
+    "chapter": 26,
+    "verse": 13
+   }
+  ]
  },
  {
   "file": "5890 Acts of the Apostles 9.4 - The Conversion on the Way to Damascus (Caravaggio).jpg",
@@ -7654,7 +9798,19 @@
   "abbr": "Acts",
   "book": "Acts of the Apostles",
   "chapter": 9,
-  "verse": 4
+  "verse": 4,
+  "parallels": [
+   {
+    "abbr": "Acts",
+    "chapter": 22,
+    "verse": 7
+   },
+   {
+    "abbr": "Acts",
+    "chapter": 26,
+    "verse": 14
+   }
+  ]
  },
  {
   "file": "5900 Acts of the Apostles 10.25 - Peter in the House of Cornelius (Doré).jpg",
