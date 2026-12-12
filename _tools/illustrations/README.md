@@ -1,9 +1,9 @@
 # Illustrations
 
-264 public-domain images in `assets/illustrations/`, each embedded in the chapter note at the verse it depicts.
+311 public-domain images in `assets/illustrations/`, each embedded in the chapter note at the verse it depicts.
 
-- 234 engravings from Gustave Doré's Bible (1866): 158 Old Testament and deuterocanonical plates from the Wikimedia Commons category "Doré's English Bible", and 76 New Testament plates cropped from Commons scans of the 1874 Polish edition (*Pismo Święte Starego i Nowego Testamentu*, vol. 2).
-- 30 paintings: Michelangelo, Rembrandt, Caravaggio, Raphael, Leonardo, Bruegel and others.
+- 236 engravings from Gustave Doré's Bible (1866): 160 Old Testament and deuterocanonical plates from the Wikimedia Commons category "Doré's English Bible", and 76 New Testament plates cropped from Commons scans of the 1874 Polish edition (*Pismo Święte Starego i Nowego Testamentu*, vol. 2).
+- 75 paintings: Michelangelo, Rembrandt, Caravaggio, Raphael, Leonardo, Giotto, Bruegel, Rubens, John Martin and others.
 
 Every file is marked public domain on Wikimedia Commons. `manifest.json` records each image's Commons source page, artist, title, year and verse.
 
@@ -18,6 +18,6 @@ python3 _tools/illustrations/embed-illustrations.py "Scripture (NRSVUE)"
 
 ## Naming
 
-`NNN Book C.V - Title (Artist).jpg`, for example `001 Genesis 1.3 - The Creation of Light (Doré).jpg`. `NNN` is the image's place on a single timeline of events (also stored as `timeline` in the manifest): the Old Testament in historical order, with the prophets, Job, Tobit, Esther and the Maccabees slotted into the period they belong to, then one harmonised life of Christ so that the same event from different Gospels sits together, then Acts and Revelation. The gallery Base (`Scripture (NRSVUE)/✱ Illustrations.base`) sorts by that number and reads the reference, title and artist out of the file name, so keep the pattern when adding images.
+`NNNN Book C.V - Title (Artist).jpg`, for example `0010 Genesis 1.3 - The Creation of Light (Doré).jpg`. `NNNN` is the image's place on a single timeline of events (also stored as `timeline` in the manifest): the Old Testament in historical order, with the prophets, Job, Tobit, Esther and the Maccabees slotted into the period they belong to, then one harmonised life of Christ so that the same event from different Gospels sits together, then Acts and Revelation. The gallery Base (`Scripture (NRSVUE)/✱ Illustrations.base`) sorts by that number and reads the reference, title and artist out of the file name, so keep the pattern when adding images. Numbers step by 10, so a new image can take a number in between without renaming the rest.
 
 Images are resized to 1400 px on the long side.
