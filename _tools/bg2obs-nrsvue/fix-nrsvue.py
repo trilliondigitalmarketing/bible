@@ -34,5 +34,11 @@ for f in root.rglob("*.md"):
             quoted = "\n".join(("> " + ln).rstrip() if ln.strip() else ">" for ln in text.split("\n"))
             return f"{m.group(1)}> [!quote] {title.group(1)}:{prev[-1]}b\n{quoted}\n"
         s = re.sub(r"^(## [^\n]+\n\n)((?!#|---|\*\*\*|>)[\s\S]*?\n)(?=\n*(?:#{2,6} |---|\*\*\*))", wrap, s, flags=re.M)
+    # last step: drop the H1 title and the top/bottom navigation lines, so chapter notes carry
+    # no wikilinks of their own and Obsidian's graph only shows links the vault owner makes
+    head = re.match(r"\A(---\n.*?\n---\n)?# [^\n]* \(NRSVUE\)\n\n[^\n]*\[\[[^\n]*\n\*\*\*\n+", s, flags=re.S)
+    if head:
+        s = (head.group(1) or "") + s[head.end():]
+        s = re.sub(r"\n+\*\*\*\n[^\n]*\[\[[^\n]*\n?\Z", "\n", s)
     if s != o: f.write_text(s, encoding="utf-8"); n += 1
 print("files changed:", n)
