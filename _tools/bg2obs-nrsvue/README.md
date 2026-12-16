@@ -20,6 +20,15 @@ EXTRAS=1 END=1 bash bg2obs-nrsvue.sh -v NRSVUE -a
 python3 fix-nrsvue.py "Scripture (NRSVUE)"
 ```
 
+1-2 Esdras and 3-4 Maccabees are built the same way in their own scratch folder, then moved in as `⁷⁴  1 Esdras`, `⁷⁵  2 Esdras`, `⁷⁶  3 Maccabees` and `⁷⁷  4 Maccabees`. Rename the folders before running `make-bases.py`, because each Base's filter names its folder:
+
+```bash
+DEUTERO=1 END=3 bash bg2obs-nrsvue.sh -v NRSVUE -a
+python3 fix-nrsvue.py "Scripture (NRSVUE)"
+```
+
+On Windows, convert `bg2obs-nrsvue.sh` to LF line endings before running it, and the generated notes to LF afterwards.
+
 Optional: `START=0 END=6` (0-based book indexes) fetches a slice; `NO_CLEANUP=1` skips cleanup so slices can be merged and cleaned once.
 
 Last, replace the book overview notes with Obsidian Bases (run from the vault root, once the extras are in place):
