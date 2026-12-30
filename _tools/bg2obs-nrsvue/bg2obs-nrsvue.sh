@@ -74,6 +74,10 @@ abbarray=(Gn Ex Lv Nm Dt Jos Jgs Ru "1 Sm" "2 Sm" "1 Kgs" "2 Kgs" "1 Chr" "2 Chr
 if [ "${EXTRAS}" = "1" ]; then
   bookarray=("Greek Esther" "Prayer of Azariah"); lengtharray=(10 1); abbarray=("Est-Gk" "Dn-PrAz")
 fi
+# NRSVUE patch: DEUTERO=1 END=3 fetches the books outside the 73-book Catholic canon
+if [ "${DEUTERO}" = "1" ]; then
+  bookarray=("1 Esdras" "2 Esdras" "3 Maccabees" "4 Maccabees"); lengtharray=(9 16 7 18); abbarray=("1 Esd" "2 Esd" "3 Mc" "4 Mc")
+fi
 
 if ${verbose} -eq "true"; then
 	echo "Starting download of ${translation} Bible."
